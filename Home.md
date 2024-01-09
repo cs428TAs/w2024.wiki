@@ -24,3 +24,4 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                      | 1
 2   | [[My Glorious Project]]                          | 3
+3   | [[LingoConnect]]                                  | 1
