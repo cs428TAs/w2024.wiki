@@ -5,4 +5,3 @@ You can see the current site at https://joinwritenow.com. It's currently built w
 Proposed by: Andrew Thibaudeau
 
 Interest:
-- 
