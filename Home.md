@@ -23,5 +23,6 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                      | 1
-2   | [[My Glorious Project]]                          | 3
+2   | [[My Glorious Project]]                           | 3
 3   | [[LingoConnect]]                                  | 1
+4   | [[Write Now Journal]]                             | 1
