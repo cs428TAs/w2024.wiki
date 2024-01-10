@@ -10,7 +10,7 @@ Imagine classic Super Mario games but in a vertical format. Instead of getting t
 
 # Challenges and sub-tasks
 - We would need to create block tiles and find some way to save and load levels. This could be done using a Json 2D array of block IDs.
-- Key mappings are simple in Godot, but we will need to figure out exactly how jumping works. Does the character jump straight up? Does it jump to whatever direction it's facing? Etc.
+- Key mappings are simple in Godot, but we will need to figure out exactly how jumping works. Does the character jump straight up? Does it jump to whatever direction it's facing? How high can in jump? Etc.
 - The map will need to scroll as the character jumps.
 - The character can only jump if it is on a block or touching the side of a block (with some margin for error).
 - We must determine how big the levels are and create and test a few levels as a proof of concept.
