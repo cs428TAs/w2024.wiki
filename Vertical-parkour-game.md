@@ -2,7 +2,7 @@ Members:
 
 Ethan Michaelis (ethanmchls@gmail.com)
 
-Imagine old-school Super Mario games but in a vertical format. Instead of getting to the far right side of the map, your goal is to get to the very top. Your character can be controlled with a d-pad to jump and move side-to-side in the air. There will also be obstacles and enemies approaching from the top and bottom, and you can jump off of them. There will be no double-jump like in Mario, but you can wall jump.
+Imagine classic Super Mario games but in a vertical format. Instead of getting to the far right side of the map, your goal is to get to the very top. Your character can be controlled with a d-pad to jump and move side-to-side in the air. There will also be obstacles and enemies approaching from the top and bottom, and you can jump off of them. There will be no double-jump like in Mario, but you can wall jump.
 
 Technologies:
 - The game would likely be programmed using Godot and gdscript. I could be convinced to use a different engine and/or language, but Godot makes 2D game dev fairly simple.
