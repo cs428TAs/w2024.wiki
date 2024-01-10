@@ -17,5 +17,5 @@ By building _Twilight Imperium_ as its separate application,  it can give other 
 For those interested, a complete copy of the rulebook can be found [here](https://images-cdn.fantasyflightgames.com/filer_public/f3/c6/f3c66512-8e19-4f30-a0d4-d7d75701fd37/ti-k0289_learn_to_playcompressed.pdf). A "beginner's introduction" to the game can be found [here](https://www.youtube.com/watch?v=_u2xEap5hBM).
 
 ## THANK YOU TO OUR BACKERS/TEAM
-Grant MacGregor
-Benjamin Tolley
+- Grant MacGregor
+- Benjamin Tolley
