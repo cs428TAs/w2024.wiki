@@ -31,3 +31,4 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Sensory Overload]]                              | 1
 8   | [[Vertical parkour game]]                         | 2
 9   | [[NLP Feedback Platform]]                         | 1
+10  | [[Alfegle]]                                       | 1
