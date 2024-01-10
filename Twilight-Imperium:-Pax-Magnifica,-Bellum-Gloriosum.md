@@ -18,5 +18,4 @@ For those interested, a complete copy of the rulebook can be found [here](https:
 
 ## THANK YOU TO OUR BACKERS/TEAM
 Grant MacGregor
-
 Benjamin Tolley
