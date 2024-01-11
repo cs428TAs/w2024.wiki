@@ -21,7 +21,7 @@ This list is a vision of the application's potential. In no way does this mean t
 6. Grocery List
 7. Add personal recipes
 
-Team:
+# Team:
 * Austin Clarke
 * Seth Fredrickson
 * Emily Asplund
