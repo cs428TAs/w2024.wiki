@@ -6,4 +6,4 @@ This type of project could be scaled up or down depending on time. We could run 
 
 Proposed by: Logan Tailleur
 
-Interest: 
+Interest: Hunter Larson
