@@ -12,5 +12,5 @@ Many details about the design of this system will need to be decided as a team. 
 - Be more extensible than Scratch (e.g., allow the addition of libraries that can be imported).
 - Make it easier to implement common object-oriented design patterns than it is in Scratch.
 
-Interested students:
+### Interested students:
 - Nathan Walker (@NWalker1208)
