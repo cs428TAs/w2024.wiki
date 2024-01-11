@@ -35,4 +35,4 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Werewolf/Mafia]]                                | 3
 12  | [[HomeChef]]                                      | 5
 13  | [[Flow‐based Graphical Programming Tool]]         | 1
-14  | [[Minecraft Mob Creator]]                   | 1
+14  | [[Minecraft Mob Creator]]                         | 1
