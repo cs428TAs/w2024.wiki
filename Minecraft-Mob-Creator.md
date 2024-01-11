@@ -3,7 +3,7 @@
 Mob creation:
 - Add new body part by inputting length, width, height, and rotations.
 - Connect body part to another body part by selecting connection type:
--- Main body: Not a connection type. The first body part is automatically assigned the role of "main body", of which all subsequent parts are appendages.
+  - Main body: Not a connection type. The first body part is automatically assigned the role of "main body", of which all subsequent parts are appendages.
 -- Body: Moves with body part it is attached to. Used for adding extra details.
 -- Head: Humanoid-type (base of head), animal type (back of head), etc..
 -- Arm: Player-type, zombie-type, blaze-type, etc..
