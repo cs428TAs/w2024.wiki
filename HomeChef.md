@@ -5,9 +5,9 @@ Personal Guide on what to make at home:
 
 Everyone has experienced the trip back and forth between the pantry and the refrigerator in order to figure out what to make. This app is designed to make that decision a whole lot easier. 
 
-All the ingredients you buy are uploaded into your virtual pantry using the barcode at the bottom of your receipt. When it comes time to cook, you open the app and scroll though the recipes. These recipes are suggested using the ingredients you have at home and the preferences that you input, such as cravings and dietary restrictions. This gives you a customized list of delicious foods that you can make without needing to run to the store.
+All the ingredients you buy are uploaded into your virtual pantry using the barcode at the bottom of your receipt. When it comes time to cook, you open the app and scroll through the recipes. These recipes are suggested using the ingredients you have at home and the preferences that you input, such as cravings and dietary restrictions. This gives you a customized list of delicious foods that you can make without needing to run to the store.
 
-The best part is that as you make or plan recipes, a grocery list can be generated for your ease when shopping. Consider this the one-stop shop for finding the right recipe.
+The best part is that if you plan the recipes, a grocery list can be generated for your ease when shopping. Consider this the one-stop shop for finding the right recipe.
 
 # Key Features
 ***
