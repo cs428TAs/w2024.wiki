@@ -5,5 +5,5 @@ I've had the idea of making a self-care or self-improvement app for a while, but
 
 For this class, I wouldn't expect to implement everything, but we can at least get a few features like a handful of different residents with different goals/tasks for the user and a decoratable town screen. 
 
-## Participants
+## Votes
 - Garrett Price
