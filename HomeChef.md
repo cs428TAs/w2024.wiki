@@ -11,7 +11,7 @@ The best part is that as you make or plan recipes, a grocery list can be generat
 
 # Key Features
 ***
-This list is a vision of the app potential. In no way does this mean that everything will be done during the semester.
+This list is a vision of the application's potential. In no way does this mean that everything will be done during the semester.
 
 1. Barcode Reader
 2. Virtual Pantry
