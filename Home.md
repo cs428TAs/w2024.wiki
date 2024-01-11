@@ -33,3 +33,4 @@ After the deadline for proposals are in, students will put their names on lists 
 9   | [[NLP Feedback Platform]]                         | 1
 10  | [[Alfegle]]                                       | 1
 11  | [[Werewolf/Mafia]]                                | 1
+12  | [[HomeChef]]                                      | 5
