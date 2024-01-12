@@ -1,0 +1,1 @@
+An app that allows you to connect with people around you (using location data) that enjoy playing the same sports as you. You can find games, create groups, message, and meet new people.
