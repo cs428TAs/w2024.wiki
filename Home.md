@@ -40,3 +40,4 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Animal Neighborhood Self Improvement App]]      | 1
 17  | [[Gameboy Emulator]]                              | 1
 18  | [[PickUp]]                                        | 1
+19  | [[StoryPoint]]                                    | 1
