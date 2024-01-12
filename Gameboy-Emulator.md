@@ -1,2 +1,5 @@
 # Gameboy Emulator
-I saw that a previous team attempted a Nintendo NES emulator so I thought it could be interesting to do something similar with a Gameboy emulator.
+I saw that a previous team attempted a Nintendo NES emulator so I thought it could be interesting to do something similar with a Gameboy emulator. I would prefer to work in C++ for the project for performance reasons. My goal would be to get simple graphics to draw to the screen, but I'm not expecting that it would be possible to get existing games to run within a semester.
+
+Interested Students:
+- Darien Campbell
