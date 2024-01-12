@@ -15,3 +15,4 @@ Many details about the design of this system will need to be decided as a team. 
 ### Interested Students
 
 - Nathan Walker (@NWalker1208)
+- Darien Campbell (@darienac)
