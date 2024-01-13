@@ -1,4 +1,4 @@
-# Members
+# Members / potential members
 Ethan Michaelis (ethanmchls@gmail.com)
 
 # Overview
