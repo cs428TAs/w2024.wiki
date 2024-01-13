@@ -13,3 +13,4 @@ The Ultimate Scripture Memorization App is a service that combines the best feat
 * Spaced Review for memorized scriptures
 
 # Team Members
+* Samuel Olausson
