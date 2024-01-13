@@ -1,5 +1,5 @@
 # NOTE TO READER
-Due to the fact that this project is part of a research lab, we have chosen to limit the team to the four currently signed up. If you still find this project utterly fascinating (this would be remarkably flattering) email me at carlsensam1@gmail.com and we can discuss possible arrangements.
+Due to the fact that this project is part of a research lab, **we have chosen to limit the team to the four currently signed up.** If you still find this project utterly fascinating (this would be remarkably flattering) email me at carlsensam1@gmail.com and we can discuss possible arrangements.
 
 # Growth Spurt Overview
 
