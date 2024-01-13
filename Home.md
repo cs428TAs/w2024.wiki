@@ -44,3 +44,4 @@ After the deadline for proposals are in, students will put their names on lists 
 20  | [[Dinner Date]]                                   | 1
 21  | [[Ultimate Scripture Memorization App]]                                   | 1
 22  | [[Song Map]]                                      | 1
+20  | [[NoteTaker]]                                     | 1
