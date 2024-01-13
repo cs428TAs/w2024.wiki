@@ -5,3 +5,7 @@ If you want to be a part of something that you can show to employers, or have a 
 If you have questions and want a pitch deck or more info please reach out to jacksonlpeterson@gmail.com
 
 Thank you 
+
+## Participants
+
+Andrew Peterson
