@@ -27,5 +27,5 @@ This project includes the two marked parts of the below Growth Spurt diagram:
 
 ![GrowthSpurt](https://github.com/cs428TAs/w2024/assets/97248640/db4d7f07-8dda-4fe6-ac4f-6c5b75e54363)
 
-### Team
+# Team
 Sam Carlsen, Hunter Corry, Ben Giles, Zarin Loosli
