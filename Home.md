@@ -47,3 +47,4 @@ After the deadline for proposals are in, students will put their names on lists 
 23  | [[NoteTaker]]                                     | 1
 24  | [[Growth Spurt Components]]                       | 4
 25  | [[Chess Engine]]                                  | 1
+26  | [[AI Story Book Generator]]                       | 1
