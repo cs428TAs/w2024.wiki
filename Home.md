@@ -42,3 +42,4 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[PickUp]]                                        | 1
 19  | [[StoryPoint]]                                    | 1
 20  | [[Dinner Date]]                                   | 1
+21  | [[Ultimate Scripture Memorization App]]                                   | 1
