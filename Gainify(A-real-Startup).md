@@ -8,4 +8,5 @@ Thank you
 
 ## Participants
 
+Jackson Peterson
 Andrew Peterson
