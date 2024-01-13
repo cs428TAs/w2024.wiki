@@ -46,4 +46,4 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[Song Map]]                                      | 1
 23  | [[NoteTaker]]                                     | 1
 24  | [[Growth Spurt Components]]                       | 4
-##  | [[Example]]                                       | #
+\#\#| [[Example]]                                     | \#
