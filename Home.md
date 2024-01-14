@@ -52,3 +52,4 @@ After the deadline for proposals are in, students will put their names on lists 
 28  | [[Quoridor]]                                      | 1
 29  | [[Parking spot rental]]                           | 1
 30  | [[Carpool Coordinator App]]                       | 1
+31  | [[Diverse Flavors App]]                           | 1
