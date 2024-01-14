@@ -50,3 +50,4 @@ After the deadline for proposals are in, students will put their names on lists 
 26  | [[AI Story Book Generator]]                       | 1
 27  | [[Golang Roomates Web App]]                       | 1
 28  | [[Quoridor]]                                      | 1
+29  | [[Parking spot rental]]                           | 1
