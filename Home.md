@@ -41,7 +41,7 @@ After the deadline for proposals are in, students will put their names on lists 
 17  | [[Gameboy Emulator]]                              | 1
 18  | [[PickUp]]                                        | 1
 19  | [[StoryPoint]]                                    | 1
-20  | [[Dinner Date]]                                   | 2
+20  | [[Dinner Date]]                                   | 3
 21  | [[Ultimate Scripture Memorization App]]           | 2
 22  | [[Song Map]]                                      | 1
 23  | [[NoteTaker]]                                     | 1
@@ -51,5 +51,5 @@ After the deadline for proposals are in, students will put their names on lists 
 27  | [[Golang Roomates Web App]]                       | 1
 28  | [[Quoridor]]                                      | 1
 29  | [[Parking spot rental]]                           | 1
-30  | [[Carpool Coordinator App]]                       | 1
+30  | [[Carpool Coordinator App]]                       | 2
 31  | [[CHIVE]]                                         | 1
