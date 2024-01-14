@@ -51,4 +51,4 @@ After the deadline for proposals are in, students will put their names on lists 
 27  | [[Golang Roomates Web App]]                       | 1
 28  | [[Quoridor]]                                      | 1
 29  | [[Parking spot rental]]                           | 1
-30  | [[Carpool App]]                                   | 1
+30  | [[Carpool Coordinator App]]                       | 1
