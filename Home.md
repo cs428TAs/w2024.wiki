@@ -48,3 +48,4 @@ After the deadline for proposals are in, students will put their names on lists 
 24  | [[Growth Spurt Components]]                       | 4
 25  | [[Chess Engine]]                                  | 1
 26  | [[AI Story Book Generator]]                       | 1
+27  | [[Golang Roomates Web App]]                       | 1
