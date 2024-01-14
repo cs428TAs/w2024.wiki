@@ -1,1 +1,1 @@
-Diverse Flavors App
+ Imagine a world where every kitchen is a cultural hotspot, and every meal is a chance to discover unique, homemade delights. 
