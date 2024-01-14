@@ -49,3 +49,4 @@ After the deadline for proposals are in, students will put their names on lists 
 25  | [[Chess Engine]]                                  | 1
 26  | [[AI Story Book Generator]]                       | 1
 27  | [[Golang Roomates Web App]]                       | 1
+28  | [[Quoridor]]                                      | 1
