@@ -3,5 +3,6 @@ This app would be for people to rent out a personal parking space. Like Airbnb, 
 
 ## Members
 Proposed by: Daria Kukharuk
+
 Interested: Jacob Brown
 
