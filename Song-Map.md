@@ -2,3 +2,4 @@ In video games, different songs play in different areas of the map. This would b
 
 Interested Students:
 * Kenneth Salomonson
+Cole Russon
