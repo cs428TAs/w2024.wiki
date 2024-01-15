@@ -3,3 +3,4 @@ I saw that a previous team attempted a Nintendo NES emulator so I thought it cou
 
 Interested Students:
 - Darien Campbell
+- Tyson Peterson
