@@ -28,9 +28,9 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 2
 5   | [[Write Now Journal]]                             | 1
 6   | [[Family Management App]]                         | 1
-7   | [[Sensory Overload]]                              | 1
+7   | [[Sensory Overload]]                              | 2
 8   | [[Vertical parkour game]]                         | 2
-9   | [[NLP Feedback Platform]]                         | 1
+9   | [[NLP Feedback Platform]]                         | 2
 10  | [[Alfegle]]                                       | 1
 11  | [[Werewolf/Mafia]]                                | 3
 12  | [[HomeChef]]                                      | 5
@@ -47,7 +47,7 @@ After the deadline for proposals are in, students will put their names on lists 
 23  | [[NoteTaker]]                                     | 1
 24  | [[Growth Spurt Components]]                       | 4
 25  | [[Chess Engine]]                                  | 1
-26  | [[AI Story Book Generator]]                       | 1
+26  | [[AI Story Book Generator]]                       | 2
 27  | [[Golang Roomates Web App]]                       | 1
 28  | [[Quoridor]]                                      | 1
 29  | [[Parking spot rental]]                           | 2
