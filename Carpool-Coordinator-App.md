@@ -5,5 +5,4 @@ It would require people to put in their schedule, and then the app would help fi
 
 ## Members
 - Alex Mercer (pitcher)
-
-Cole Russon
+- Cole Russon
