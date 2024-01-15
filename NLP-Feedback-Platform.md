@@ -11,3 +11,5 @@ It would also be ideal if this platform could be white-labelled (i.e., visually 
 ### Interested Students
 
 - Nathan Walker (@NWalker1208)
+
+- Calvin Pugmire (@C4LV1NPU6)
