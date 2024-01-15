@@ -5,7 +5,7 @@ The rubric for the grading system would be based on the criteria borrowed from C
 I do not know exactly how to actually do this. It would require implementing some computer vision principles, but once finished someone would be able to look up their own flags and see how it scored. It would also be cool to include an explanation of why a certain flag gets a certain grade.
 
 
-The North American Vexillological Association has done something similar [https://nava.clubexpress.com/2022-survey](here), but it would be cool to try expanding it.
+The North American Vexillological Association has done something similar [here](https://nava.clubexpress.com/2022-survey), but it would be cool to try expanding it.
 
 Proposed by: Henry Young
 
