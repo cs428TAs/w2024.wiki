@@ -10,4 +10,5 @@ A working version would just be focusing on getting a single player experience w
 
 ## Participants
 Andrew Peterson (person who pitched idea)
+
 Calvin (person who is interested)
