@@ -3,3 +3,5 @@ A friend of mine gave me this idea a while back. The idea is an app for parents 
 Proposed by: Andrew Thibaudeau
 
 Interest:
+
+- Nathan Walker
