@@ -5,3 +5,4 @@ Interested Students:
 - Darien Campbell
 - Tyson Peterson
 - Henry Young
+- Andrew Peterson
