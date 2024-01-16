@@ -10,3 +10,7 @@ Quoridor is a board game played with two or four players. The point of the game 
 
 [Amazon link](https://www.amazon.com/GIGAMIC-GCQO-Quoridor/dp/B00001NTXN)
 
+## Interested Students
+
+- Nathan Walker
+
