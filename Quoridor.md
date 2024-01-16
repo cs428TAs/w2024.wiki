@@ -12,5 +12,6 @@ Quoridor is a board game played with two or four players. The point of the game 
 
 ## Interested Students
 
+- Harrison Winslow
 - Nathan Walker
 
