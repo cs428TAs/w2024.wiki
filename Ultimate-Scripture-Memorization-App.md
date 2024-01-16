@@ -9,7 +9,7 @@ The Ultimate Scripture Memorization App is a service that combines the best feat
  * Recite it (with your own voice recording or with good TTS)
  * etc.
 * The ability to store scriptures in a variety of languages
-* Remdiners
+* Reminders
 * Spaced Review for memorized scriptures
 
 # Team Members
