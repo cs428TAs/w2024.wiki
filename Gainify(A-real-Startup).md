@@ -8,5 +8,5 @@ Thank you
 
 ## Participants
 
-Jackson Peterson
-Andrew Peterson
+- Jackson Peterson
+- Andrew Peterson
