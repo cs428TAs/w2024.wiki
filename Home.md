@@ -41,10 +41,10 @@ After the deadline for proposals are in, students will put their names on lists 
 17  | [[Gameboy Emulator]]                              | 4
 18  | [[PickUp]]                                        | 1
 19  | [[StoryPoint]]                                    | 2
-20  | [[Dinner Date]]                                   | 4
+20  | [[Dinner Date]]                                   | 5
 21  | [[Ultimate Scripture Memorization App]]           | 2
 22  | [[Song Map]]                                      | 3
-23  | [[NoteTaker]]                                     | 1
+23  | [[NoteTaker]]                                     | 2
 24  | [[Growth Spurt Components]]                       | 4
 25  | [[Chess Engine]]                                  | 1
 26  | [[AI Story Book Generator]]                       | 2
