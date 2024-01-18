@@ -3,3 +3,4 @@ StoryPoint combines artificial intelligence and family history. Many families li
 ### Interested Students
 
 - Nathan Walker
+- Logan Tailleur
