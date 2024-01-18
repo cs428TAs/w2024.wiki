@@ -6,3 +6,4 @@ Interest:
 
 - Nathan Walker
 - Anson Savage
+- Logan Tailleur
