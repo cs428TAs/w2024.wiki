@@ -43,7 +43,7 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[StoryPoint]]                                    | 3
 20  | [[Dinner Date]]                                   | 5
 21  | [[Ultimate Scripture Memorization App]]           | 2
-22  | [[Song Map]]                                      | 3
+22  | [[Song Map]]                                      | 4
 23  | [[NoteTaker]]                                     | 2
 24  | [[Growth Spurt Components]]                       | 4
 25  | [[Chess Engine]]                                  | 1
