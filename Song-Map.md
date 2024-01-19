@@ -4,3 +4,4 @@ Interested Students:
 * Kenneth Salomonson
 * Cole Russon
 * Andrew Peterson
+* Darien Campbell
