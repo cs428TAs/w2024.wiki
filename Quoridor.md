@@ -15,4 +15,5 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Harrison Winslow
 - Nathan Walker
 - Andrew Thibaudeau
+- Henry Young
 
