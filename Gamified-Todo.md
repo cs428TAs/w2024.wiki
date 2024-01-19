@@ -4,4 +4,4 @@ Basically a simple web app that makes it easy to do a daily planning adding todo
 
 ## Participants
 Kaden Klein (person who pitched idea)
-
+Jacob Brown
