@@ -55,4 +55,4 @@ After the deadline for proposals are in, students will put their names on lists 
 31  | [[CHIVE]]                                         | 1
 32  | [[Anti Scrolling Blogging]]                       | 1
 33  | [[Flag Grader]]                                   | 2
-34  | [[Gamified Todo]]                                 | 1
+34  | [[Gamified Todo]]                                 | 2
