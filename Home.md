@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[My Glorious Project]]                           | 3
 3   | [[LingoConnect]]                                  | 1
 4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 2
-5   | [[Write Now Journal]]                             | 1
+5   | [[Write Now Journal]]                             | 2
 6   | [[Family Management App]]                         | 4
 7   | [[Sensory Overload]]                              | 3
 8   | [[Vertical parkour game]]                         | 3
