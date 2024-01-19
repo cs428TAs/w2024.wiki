@@ -29,7 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Write Now Journal]]                             | 1
 6   | [[Family Management App]]                         | 4
 7   | [[Sensory Overload]]                              | 3
-8   | [[Vertical parkour game]]                         | 2
+8   | [[Vertical parkour game]]                         | 3
 9   | [[NLP Feedback Platform]]                         | 2
 10  | [[Alfegle]]                                       | 1
 11  | [[Werewolf/Mafia]]                                | 4
