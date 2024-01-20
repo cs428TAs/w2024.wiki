@@ -14,4 +14,5 @@ The only downside is using the OpenAI API costs money, but it shouldn’t be too
 Jacob Brown
 
 **People interested:**
-Calvin Pugmire
+Calvin Pugmire  
+Zach Driskill  
