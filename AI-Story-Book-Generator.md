@@ -13,6 +13,6 @@ The only downside is using the OpenAI API costs money, but it shouldn’t be too
 **Submitted by:**
 Jacob Brown
 
-**People interested:**
+**People interested:**  
 Calvin Pugmire  
 Zach Driskill  
