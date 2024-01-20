@@ -3,3 +3,4 @@ I know what you are thinking, "A chess engine, really??? How boring!" Hear me ou
 
 Interested Students:
 - Zak Beach
+- Zach Driskill
