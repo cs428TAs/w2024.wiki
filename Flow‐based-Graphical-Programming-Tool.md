@@ -17,3 +17,4 @@ Many details about the design of this system will need to be decided as a team. 
 - Nathan Walker (@NWalker1208)
 - Darien Campbell (@darienac)
 - Kaden Klein (interested)
+- Daria Kukharuk (interested)
