@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 9   | [[NLP Feedback Platform]]                         | 2
 10  | [[Alfegle]]                                       | 1
 11  | [[Werewolf/Mafia]]                                | 4
-12  | [[HomeChef]]                                      | 6
+12  | [[HomeChef]]                                      | 7
 13  | [[Flow‐based Graphical Programming Tool]]         | 3
 14  | [[Minecraft Mob Creator]]                         | 1
 15  | [[Gainify(A real Startup)]]                       | 2
