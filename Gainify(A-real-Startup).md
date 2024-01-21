@@ -10,3 +10,4 @@ Thank you
 
 - Jackson Peterson
 - Andrew Peterson
+- Daria Kukharuk
