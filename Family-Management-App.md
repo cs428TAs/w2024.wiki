@@ -8,4 +8,4 @@ Interest:
 - Anson Savage
 - Logan Tailleur
 - Ryan Harper
--Josh Tidwell
+- Josh Tidwell
