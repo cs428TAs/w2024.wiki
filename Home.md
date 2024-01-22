@@ -39,13 +39,13 @@ After the deadline for proposals are in, students will put their names on lists 
 24  | [[Growth Spurt Components]]                       | 4
 9   | [[NLP Feedback Platform]]                         | 4
 16  | [[Animal Neighborhood Self Improvement App]]      | 3
+42  | [[Code Lingo]]                                    | 3
 15  | [[Gainify(A real Startup)]]                       | 3
 33  | [[Flag Grader]]                                   | 3
 2   | [[My Glorious Project]]                           | 3
 29  | [[Parking spot rental]]                           | 3
 39  | [[SQL Linter]]                                    | 3
 4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
-42  | [[Code Lingo]]                                    | 3
 30  | [[Carpool Coordinator App]]                       | 2
 25  | [[Chess Engine]]                                  | 2
 3   | [[LingoConnect]]                                  | 2
