@@ -12,8 +12,6 @@ It would also be ideal if this platform could be white-labelled (i.e., visually 
 
 - Nathan Walker (@NWalker1208)
 
-- Calvin Pugmire (@C4LV1NPU6)
-
 - Daria Kukharuk (@kukharukdaria)
 - Anson Savage (@ansonsavage)
 - Arvi Haxhillari (@Arvi-H)
