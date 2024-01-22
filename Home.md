@@ -61,4 +61,5 @@ After the deadline for proposals are in, students will put their names on lists 
 37  | [[BestReads]]                                     | 1
 38  | [[RecipeSwipe]]                                  | 1
 39  | [[SQL Linter]]                                    | 1
+40  | [[Rent Made Easy]]                                | 1
 
