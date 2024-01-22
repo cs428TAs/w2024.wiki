@@ -59,5 +59,5 @@ After the deadline for proposals are in, students will put their names on lists 
 35  | [[SalesSalesSales]]                               | 1
 36  | [[Introverts Meet]]                               | 1
 37  | [[BestReads]]                                     | 1
-38  | [[Recipe Swipe]]                                  | 1
+38  | [[RecipeSwipe]]                                  | 1
 
