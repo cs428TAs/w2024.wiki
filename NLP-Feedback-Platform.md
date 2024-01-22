@@ -15,3 +15,4 @@ It would also be ideal if this platform could be white-labelled (i.e., visually 
 - Calvin Pugmire (@C4LV1NPU6)
 
 - Daria Kukharuk (@kukharukdaria)
+- Anson Savage (@ansonsavage)
