@@ -18,4 +18,4 @@ Many details about the design of this system will need to be decided as a team. 
 - Darien Campbell (@darienac)
 - Kaden Klein (interested)
 - Daria Kukharuk (interested)
-- Anson Savage (interested)
+- Anson Savage (@ansonsavage interested :)
