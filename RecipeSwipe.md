@@ -7,3 +7,4 @@ To discover new recipes the user can then swipe if they want to save for later, 
 ### Members 
 
 Weston Smith
+Jacob Brown
