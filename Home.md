@@ -22,45 +22,45 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird]]                                      | 1
-2   | [[My Glorious Project]]                           | 3
-3   | [[LingoConnect]]                                  | 2
-4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
-5   | [[Write Now Journal]]                             | 2
-6   | [[Family Management App]]                         | 5
-7   | [[Sensory Overload]]                              | 5
-8   | [[Vertical parkour game]]                         | 5
-9   | [[NLP Feedback Platform]]                         | 3
-10  | [[Alfegle]]                                       | 1
-11  | [[Werewolf/Mafia]]                                | 6
-12  | [[HomeChef]]                                      | 7
-13  | [[Flow‐based Graphical Programming Tool]]         | 5
-14  | [[Minecraft Mob Creator]]                         | 2
-15  | [[Gainify(A real Startup)]]                       | 2
-16  | [[Animal Neighborhood Self Improvement App]]      | 3
-17  | [[Gameboy Emulator]]                              | 5
-18  | [[PickUp]]                                        | 1
-19  | [[StoryPoint]]                                    | 6
 20  | [[Dinner Date]]                                   | 7
-21  | [[Ultimate Scripture Memorization App]]           | 2
-22  | [[Song Map]]                                      | 5
-23  | [[NoteTaker]]                                     | 3
-24  | [[Growth Spurt Components]]                       | 4
-25  | [[Chess Engine]]                                  | 2
-26  | [[AI Story Book Generator]]                       | 4
-27  | [[Golang Roomates Web App]]                       | 1
+12  | [[HomeChef]]                                      | 7
 28  | [[Quoridor]]                                      | 6
-29  | [[Parking spot rental]]                           | 2
-30  | [[Carpool Coordinator App]]                       | 2
-31  | [[CHIVE]]                                         | 1
+11  | [[Werewolf/Mafia]]                                | 6
+19  | [[StoryPoint]]                                    | 6
+6   | [[Family Management App]]                         | 5
+13  | [[Flow‐based Graphical Programming Tool]]         | 5
+17  | [[Gameboy Emulator]]                              | 5
+7   | [[Sensory Overload]]                              | 5
+22  | [[Song Map]]                                      | 5
+8   | [[Vertical parkour game]]                         | 5
+26  | [[AI Story Book Generator]]                       | 4
 32  | [[Anti Scrolling Blogging]]                       | 4
-33  | [[Flag Grader]]                                   | 3
 34  | [[Gamified Todo]]                                 | 4
-35  | [[SalesSalesSales]]                               | 1
-36  | [[Introverts Meet]]                               | 1
-37  | [[BestReads]]                                     | 1
-38  | [[RecipeSwipe]]                                   | 2
+24  | [[Growth Spurt Components]]                       | 4
+16  | [[Animal Neighborhood Self Improvement App]]      | 3
+33  | [[Flag Grader]]                                   | 3
+2   | [[My Glorious Project]]                           | 3
+9   | [[NLP Feedback Platform]]                         | 3
+23  | [[NoteTaker]]                                     | 3
 39  | [[SQL Linter]]                                    | 3
+4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
+30  | [[Carpool Coordinator App]]                       | 2
+25  | [[Chess Engine]]                                  | 2
+15  | [[Gainify(A real Startup)]]                       | 2
+3   | [[LingoConnect]]                                  | 2
+14  | [[Minecraft Mob Creator]]                         | 2
+29  | [[Parking spot rental]]                           | 2
+38  | [[RecipeSwipe]]                                   | 2
 40  | [[Rent Made Easy]]                                | 2
 41  | [[Ward Hopper]]                                   | 2
+5   | [[Write Now Journal]]                             | 2
+21  | [[Ultimate Scripture Memorization App]]           | 2
+10  | [[Alfegle]]                                       | 1
+37  | [[BestReads]]                                     | 1
+31  | [[CHIVE]]                                         | 1
+1   | [[Frasgird]]                                      | 1
+27  | [[Golang Roomates Web App]]                       | 1
+36  | [[Introverts Meet]]                               | 1
+18  | [[PickUp]]                                        | 1
+35  | [[SalesSalesSales]]                               | 1
 
