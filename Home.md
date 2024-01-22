@@ -51,7 +51,7 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[LingoConnect]]                                  | 2
 14  | [[Minecraft Mob Creator]]                         | 2
 23  | [[NoteTaker]]                                     | 2
-38  | [[RecipeSwipe]]                                   | 2
+38  | [[RecipeSwipe]]                                   | 3
 40  | [[Rent Made Easy]]                                | 2
 41  | [[Ward Hopper]]                                   | 3
 5   | [[Write Now Journal]]                             | 2
