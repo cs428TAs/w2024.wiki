@@ -62,4 +62,5 @@ After the deadline for proposals are in, students will put their names on lists 
 38  | [[RecipeSwipe]]                                   | 2
 39  | [[SQL Linter]]                                    | 1
 40  | [[Rent Made Easy]]                                | 2
+41  | [[Ward Hopper]]                                   | 1
 
