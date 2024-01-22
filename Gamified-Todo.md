@@ -7,3 +7,4 @@ Basically a simple web app that makes it easy to do a daily planning adding todo
 * Jacob Brown
 * Daria Kukharuk
 * Tyler Pearson
+* Kylie Callaway
