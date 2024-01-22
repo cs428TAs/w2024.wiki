@@ -6,3 +6,4 @@ Interested Students:
 - Tyson Peterson
 - Henry Young
 - Andrew Peterson
+- Grant MacGregor
