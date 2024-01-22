@@ -54,14 +54,4 @@ After the deadline for proposals are in, students will put their names on lists 
 38  | [[RecipeSwipe]]                                   | 3
 40  | [[Rent Made Easy]]                                | 2
 41  | [[Ward Hopper]]                                   | 3
-5   | [[Write Now Journal]]                             | 2
-21  | [[Ultimate Scripture Memorization App]]           | 2
-10  | [[Alfegle]]                                       | 1
-37  | [[BestReads]]                                     | 1
-31  | [[CHIVE]]                                         | 1
-1   | [[Frasgird]]                                      | 1
-27  | [[Golang Roomates Web App]]                       | 1
-36  | [[Introverts Meet]]                               | 1
-18  | [[PickUp]]                                        | 1
-35  | [[SalesSalesSales]]                               | 1
 
