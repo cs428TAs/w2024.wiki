@@ -7,3 +7,4 @@ Interested Students:
 * Darien Campbell
 * Abel Nelson
 * Arvi Haxhillari
+* Calvin Pugmire
