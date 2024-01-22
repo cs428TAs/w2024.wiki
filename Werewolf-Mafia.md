@@ -8,6 +8,7 @@ Proposed by: Logan Tailleur
 
 Interest:
 
+- Calvin Pugmire
 - Hunter Larson
 - Andrew Thibaudeau
 - Nathan Walker
