@@ -11,3 +11,4 @@ Interest:
 - Hunter Larson
 - Andrew Thibaudeau
 - Nathan Walker
+- Grant MacGregor
