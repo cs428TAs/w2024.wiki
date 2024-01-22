@@ -42,7 +42,7 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[My Glorious Project]]                           | 3
 39  | [[SQL Linter]]                                    | 3
 4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
-42  | [[Code-Lingo]]                                    | 3
+42  | [[Code Lingo]]                                    | 3
 30  | [[Carpool Coordinator App]]                       | 2
 25  | [[Chess Engine]]                                  | 2
 15  | [[Gainify(A real Startup)]]                       | 2
