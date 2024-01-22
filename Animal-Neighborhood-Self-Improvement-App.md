@@ -8,3 +8,4 @@ For this class, I wouldn't expect to implement everything, but we can at least g
 ## Votes
 - Garrett Price
 - Daria Kukharuk
+- Grant MacGregor
