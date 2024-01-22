@@ -1,6 +1,0 @@
-With Omegle shut down, a massive vacuum has opened up in which Omegle alternatives are vying to fill the void. Omegle was a live video chat service in which users were randomly paired in one-on-one video and chat sessions without the need to register. It was shut down due to the depravity of internet users, but what if a safe alternative existed?
-
-Throughout history, the best journalists, politicians, and researchers have been those with a "boots on the ground" mentality. Talking to random people with different backgrounds, principles, experiences, and beliefs expands one's own wisdom and widens their global perspective. Alfegle is like Omegle, except it involves a lengthy and secure user registration system, (with hefty rule enforcement), and it is more rewarding. Users can award each other points by learning from each other and having a beneficial conversation, and accruing points comes with useless clout like on Reddit. Users can maintain a log where they record the things they learn from fellow users, including common ground and newfound wisdom. Meeting with a Beverly Hills billionaire will offer different insight from meeting with a Provo hundredaire. Sociology researchers, language learners, and missionaries can now rejoice.
-
-Names:
-* Gage Moore
