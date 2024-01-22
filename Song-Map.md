@@ -6,3 +6,4 @@ Interested Students:
 * Andrew Peterson
 * Darien Campbell
 * Abel Nelson
+* Arvi Haxhillari
