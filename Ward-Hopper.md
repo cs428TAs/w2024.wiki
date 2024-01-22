@@ -3,3 +3,4 @@ This app is like Rate My Professor but for your ward. It will tell you what peer
 Interested Students:
 Sydney Allen
 Josh Lee
+Josh Tidwell
