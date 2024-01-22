@@ -19,6 +19,4 @@ Mob creation:
 
 Proposed by: Calvin Pugmire.
 
-Joined by: 
-
-- Grant MacGregor
+Joined by: Grant MacGregor.
