@@ -9,4 +9,3 @@ Interest:
 - Logan Tailleur
 - Ryan Harper
 - Josh Tidwell
-- Grant MacGregor
