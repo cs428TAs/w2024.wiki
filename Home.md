@@ -47,7 +47,7 @@ After the deadline for proposals are in, students will put their names on lists 
 23  | [[NoteTaker]]                                     | 3
 24  | [[Growth Spurt Components]]                       | 4
 25  | [[Chess Engine]]                                  | 2
-26  | [[AI Story Book Generator]]                       | 2
+26  | [[AI Story Book Generator]]                       | 3
 27  | [[Golang Roomates Web App]]                       | 1
 28  | [[Quoridor]]                                      | 6
 29  | [[Parking spot rental]]                           | 2
