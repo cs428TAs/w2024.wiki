@@ -12,6 +12,9 @@ A working version would just be focusing on getting a single player experience w
 Andrew Peterson (person who pitched idea)
 
 Calvin (person who is interested)
+
 Logan Tailleur (interested)
+
 Henry Young (also interested)
+
 Collin Webb (interested)
