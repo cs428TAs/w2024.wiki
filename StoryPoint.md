@@ -7,3 +7,4 @@ StoryPoint combines artificial intelligence and family history. Many families li
 - Logan Tailleur
 - Ryan Harper
 - Jacob Brown
+- Jared Devenport
