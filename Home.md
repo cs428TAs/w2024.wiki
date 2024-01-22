@@ -40,7 +40,6 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Animal Neighborhood Self Improvement App]]      | 3
 33  | [[Flag Grader]]                                   | 3
 2   | [[My Glorious Project]]                           | 3
-9   | [[NLP Feedback Platform]]                         | 3
 23  | [[NoteTaker]]                                     | 3
 39  | [[SQL Linter]]                                    | 3
 4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
@@ -49,6 +48,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[Gainify(A real Startup)]]                       | 2
 3   | [[LingoConnect]]                                  | 2
 14  | [[Minecraft Mob Creator]]                         | 2
+9   | [[NLP Feedback Platform]]                         | 2
 29  | [[Parking spot rental]]                           | 2
 38  | [[RecipeSwipe]]                                   | 2
 40  | [[Rent Made Easy]]                                | 2
