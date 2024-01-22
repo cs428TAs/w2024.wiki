@@ -25,14 +25,14 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Frasgird]]                                      | 1
 2   | [[My Glorious Project]]                           | 3
 3   | [[LingoConnect]]                                  | 1
-4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 2
+4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
 5   | [[Write Now Journal]]                             | 2
 6   | [[Family Management App]]                         | 5
 7   | [[Sensory Overload]]                              | 4
 8   | [[Vertical parkour game]]                         | 3
 9   | [[NLP Feedback Platform]]                         | 2
 10  | [[Alfegle]]                                       | 1
-11  | [[Werewolf/Mafia]]                                | 5
+11  | [[Werewolf/Mafia]]                                | 6
 12  | [[HomeChef]]                                      | 7
 13  | [[Flow‐based Graphical Programming Tool]]         | 3
 14  | [[Minecraft Mob Creator]]                         | 2
@@ -43,7 +43,7 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[StoryPoint]]                                    | 5
 20  | [[Dinner Date]]                                   | 6
 21  | [[Ultimate Scripture Memorization App]]           | 2
-22  | [[Song Map]]                                      | 4
+22  | [[Song Map]]                                      | 5
 23  | [[NoteTaker]]                                     | 3
 24  | [[Growth Spurt Components]]                       | 4
 25  | [[Chess Engine]]                                  | 2
