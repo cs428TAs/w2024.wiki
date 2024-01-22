@@ -5,5 +5,9 @@ You could have a certain number of favorites - people whose pages you have saved
 The idea wouldn't be to blow up, but rather to just promote creative thinking while still saving a digital history for future generations, as well as try to demote scrolling.
 
 Idea: Cole Russon
+
 Interested:
+
 Daria Kukharuk
+
+Gage Moore
