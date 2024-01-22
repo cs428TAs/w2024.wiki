@@ -4,13 +4,11 @@ I think the solution to these issues is to create an online tool for a narrator 
 
 This type of project could be scaled up or down depending on time. We could run with the bare-bones version of the game where there are only two factions or the functionality of the narrator/player views could be scaled back. I think it would be interesting to get a small version of the game running and then add in functionality as we test the game.
 
-Proposed by: Logan Tailleur
-
-Interest:
-
-- Calvin Pugmire
-- Hunter Larson
-- Andrew Thibaudeau
-- Nathan Walker
-- Grant MacGregor
-- Abel Nelson
+Team Members:
+- Logan Tailleur.
+- Calvin Pugmire.
+- Hunter Larson.
+- Andrew Thibaudeau.
+- Nathan Walker.
+- Grant MacGregor.
+- Abel Nelson.
