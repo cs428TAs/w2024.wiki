@@ -26,12 +26,12 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[HomeChef]]                                      | 7
 11  | [[Werewolf/Mafia]]                                | 7
 28  | [[Quoridor]]                                      | 6
+22  | [[Song Map]]                                      | 6
 19  | [[StoryPoint]]                                    | 6
 6   | [[Family Management App]]                         | 5
 13  | [[Flow‐based Graphical Programming Tool]]         | 5
 17  | [[Gameboy Emulator]]                              | 5
 7   | [[Sensory Overload]]                              | 5
-22  | [[Song Map]]                                      | 5
 8   | [[Vertical parkour game]]                         | 5
 26  | [[AI Story Book Generator]]                       | 4
 32  | [[Anti Scrolling Blogging]]                       | 4
