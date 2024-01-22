@@ -41,7 +41,6 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Animal Neighborhood Self Improvement App]]      | 3
 42  | [[Code Lingo]]                                    | 3
 15  | [[Gainify(A real Startup)]]                       | 3
-33  | [[Flag Grader]]                                   | 3
 2   | [[My Glorious Project]]                           | 3
 29  | [[Parking spot rental]]                           | 3
 39  | [[SQL Linter]]                                    | 3
