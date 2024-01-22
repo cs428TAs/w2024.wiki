@@ -7,3 +7,4 @@ Interested Students:
 - Henry Young
 - Andrew Peterson
 - Grant MacGregor
+- Miguel Santo
