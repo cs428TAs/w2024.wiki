@@ -28,7 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
 5   | [[Write Now Journal]]                             | 2
 6   | [[Family Management App]]                         | 5
-7   | [[Sensory Overload]]                              | 4
+7   | [[Sensory Overload]]                              | 5
 8   | [[Vertical parkour game]]                         | 4
 9   | [[NLP Feedback Platform]]                         | 2
 10  | [[Alfegle]]                                       | 1
