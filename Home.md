@@ -30,18 +30,18 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Family Management App]]                         | 5
 7   | [[Sensory Overload]]                              | 5
 8   | [[Vertical parkour game]]                         | 5
-9   | [[NLP Feedback Platform]]                         | 2
+9   | [[NLP Feedback Platform]]                         | 3
 10  | [[Alfegle]]                                       | 1
 11  | [[Werewolf/Mafia]]                                | 6
 12  | [[HomeChef]]                                      | 7
-13  | [[Flow‐based Graphical Programming Tool]]         | 3
+13  | [[Flow‐based Graphical Programming Tool]]         | 4
 14  | [[Minecraft Mob Creator]]                         | 2
 15  | [[Gainify(A real Startup)]]                       | 2
 16  | [[Animal Neighborhood Self Improvement App]]      | 3
 17  | [[Gameboy Emulator]]                              | 5
 18  | [[PickUp]]                                        | 1
 19  | [[StoryPoint]]                                    | 6
-20  | [[Dinner Date]]                                   | 6
+20  | [[Dinner Date]]                                   | 7
 21  | [[Ultimate Scripture Memorization App]]           | 2
 22  | [[Song Map]]                                      | 5
 23  | [[NoteTaker]]                                     | 3
