@@ -20,8 +20,6 @@ After the deadline for proposals are in, students will put their names on lists 
 
 ## Active Projects
 
-Please reorder the projects you vote on so they are listed in order (# of members > alphabetical).
-
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 20  | [[Dinner Date]]                                   | 7
