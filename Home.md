@@ -24,7 +24,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                      | 1
 2   | [[My Glorious Project]]                           | 3
-3   | [[LingoConnect]]                                  | 1
+3   | [[LingoConnect]]                                  | 2
 4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
 5   | [[Write Now Journal]]                             | 2
 6   | [[Family Management App]]                         | 5
