@@ -22,8 +22,8 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-20  | [[Dinner Date]]                                   | 8
-12  | [[HomeChef]]                                      | 7
+20  | [[Dinner Date]]                                   | 7
+12  | [[HomeChef]]                                      | 8
 22  | [[Song Map]]                                      | 7
 11  | [[Werewolf/Mafia]]                                | 7
 17  | [[Gameboy Emulator]]                              | 6
