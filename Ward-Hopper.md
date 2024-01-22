@@ -4,4 +4,3 @@ Interested Students:
 Sydney Allen
 Josh Lee
 Josh Tidwell
-Kylie Callaway
