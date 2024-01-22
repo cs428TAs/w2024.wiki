@@ -17,3 +17,4 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Andrew Thibaudeau
 - Henry Young
 - Ethan Michaelis
+- Grant MacGregor
