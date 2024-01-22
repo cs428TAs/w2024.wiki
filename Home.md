@@ -57,3 +57,5 @@ After the deadline for proposals are in, students will put their names on lists 
 33  | [[Flag Grader]]                                   | 3
 34  | [[Gamified Todo]]                                 | 4
 35  | [[SalesSalesSales]]                               | 1
+36  | [[Introverts Meet]]                               | 1
+37  | [[BestReads]]                                     | 1
