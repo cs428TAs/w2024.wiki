@@ -60,7 +60,7 @@ After the deadline for proposals are in, students will put their names on lists 
 36  | [[Introverts Meet]]                               | 1
 37  | [[BestReads]]                                     | 1
 38  | [[RecipeSwipe]]                                   | 2
-39  | [[SQL Linter]]                                    | 2
+39  | [[SQL Linter]]                                    | 3
 40  | [[Rent Made Easy]]                                | 2
 41  | [[Ward Hopper]]                                   | 1
 
