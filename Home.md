@@ -40,7 +40,7 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Animal Neighborhood Self Improvement App]]      | 3
 17  | [[Gameboy Emulator]]                              | 5
 18  | [[PickUp]]                                        | 1
-19  | [[StoryPoint]]                                    | 5
+19  | [[StoryPoint]]                                    | 6
 20  | [[Dinner Date]]                                   | 6
 21  | [[Ultimate Scripture Memorization App]]           | 2
 22  | [[Song Map]]                                      | 5
