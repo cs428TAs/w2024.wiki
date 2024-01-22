@@ -53,7 +53,7 @@ After the deadline for proposals are in, students will put their names on lists 
 23  | [[NoteTaker]]                                     | 2
 38  | [[RecipeSwipe]]                                   | 2
 40  | [[Rent Made Easy]]                                | 2
-41  | [[Ward Hopper]]                                   | 2
+41  | [[Ward Hopper]]                                   | 3
 5   | [[Write Now Journal]]                             | 2
 21  | [[Ultimate Scripture Memorization App]]           | 2
 10  | [[Alfegle]]                                       | 1
