@@ -53,7 +53,7 @@ After the deadline for proposals are in, students will put their names on lists 
 29  | [[Parking spot rental]]                           | 2
 30  | [[Carpool Coordinator App]]                       | 2
 31  | [[CHIVE]]                                         | 1
-32  | [[Anti Scrolling Blogging]]                       | 1
+32  | [[Anti Scrolling Blogging]]                       | 2
 33  | [[Flag Grader]]                                   | 3
 34  | [[Gamified Todo]]                                 | 4
 35  | [[SalesSalesSales]]                               | 1
