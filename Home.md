@@ -32,13 +32,13 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Vertical parkour game]]                         | 3
 9   | [[NLP Feedback Platform]]                         | 2
 10  | [[Alfegle]]                                       | 1
-11  | [[Werewolf/Mafia]]                                | 4
+11  | [[Werewolf/Mafia]]                                | 5
 12  | [[HomeChef]]                                      | 7
 13  | [[Flow‐based Graphical Programming Tool]]         | 3
-14  | [[Minecraft Mob Creator]]                         | 1
+14  | [[Minecraft Mob Creator]]                         | 2
 15  | [[Gainify(A real Startup)]]                       | 2
-16  | [[Animal Neighborhood Self Improvement App]]      | 1
-17  | [[Gameboy Emulator]]                              | 4
+16  | [[Animal Neighborhood Self Improvement App]]      | 3
+17  | [[Gameboy Emulator]]                              | 5
 18  | [[PickUp]]                                        | 1
 19  | [[StoryPoint]]                                    | 5
 20  | [[Dinner Date]]                                   | 6
@@ -49,7 +49,7 @@ After the deadline for proposals are in, students will put their names on lists 
 25  | [[Chess Engine]]                                  | 2
 26  | [[AI Story Book Generator]]                       | 2
 27  | [[Golang Roomates Web App]]                       | 1
-28  | [[Quoridor]]                                      | 5
+28  | [[Quoridor]]                                      | 6
 29  | [[Parking spot rental]]                           | 2
 30  | [[Carpool Coordinator App]]                       | 2
 31  | [[CHIVE]]                                         | 1
