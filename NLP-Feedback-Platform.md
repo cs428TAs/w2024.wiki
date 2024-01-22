@@ -16,3 +16,4 @@ It would also be ideal if this platform could be white-labelled (i.e., visually 
 
 - Daria Kukharuk (@kukharukdaria)
 - Anson Savage (@ansonsavage)
+- Arvi Haxhillari (@Arvi-H)
