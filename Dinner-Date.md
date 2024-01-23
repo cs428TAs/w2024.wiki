@@ -21,7 +21,7 @@ A picture of a restaurant slides onto your screen.
 
 ***
 
-### Team Members:
+# Team Members:
 - Hunter Crandall
 - Arvi Haxhillari
 - Kimball George
