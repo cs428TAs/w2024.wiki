@@ -4,7 +4,7 @@ Have you ever asked someone where they want to eat and all they can say is "I do
 # Summary of features
 ## Connection
 * Connect with a person (or multiple? Possibility for multiple friends or groups? Or focus on one person? Or feature that allows you to click on a person and see shared interests? Notifications for specific people?)
-* Album / collection of similarly liked places?
+* Album / collection of similarly liked places? (This would allow for you to connect with multiple people, and look through all the places yall have both liked)
 ## Interactivity
 A picture of a restaurant slides onto your screen.
 * Swiping one direction is a like, swiping another is a dislike
