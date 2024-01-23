@@ -18,3 +18,12 @@ A picture of a restaurant slides onto your screen.
 * Type of dining (fast food, casual dining, semi-formal dining, very formal)
 * Whether they have a drive-through, take out, and / or in-store seating
 * A brief menu? Or a link to one?
+
+***
+
+### Team Members:
+- Hunter Crandall
+- Arvi Haxhillari
+- Kimball George
+- Kaleb Ho Ching
+- Harrison Winslow
