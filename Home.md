@@ -24,7 +24,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 20  | [[Dinner Date]]                                   | 7
 12  | [[HomeChef]]                                      | 8
-11  | [[Werewolf/Mafia]]                                | 7
+11  | [[Werewolf/Mafia]]                                | 6
 17  | [[Gameboy Emulator]]                              | 6
 28  | [[Quoridor]]                                      | 6
 6   | [[Family Management App]]                         | 5
