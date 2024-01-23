@@ -3,3 +3,5 @@ Description: Ward Hopper is an application like Rate My Professor that allows yo
 Group:
 Sydney Allen,
 Josh Lee,
+Zak Beach,
+Kethura Byrd
