@@ -4,6 +4,7 @@ The blogging aspect would be open ended - pictures, writing, thoughts, etc.There
 Idea: Cole Russon
 
 Members:
+
 Cole Russon
 
 Daria Kukharuk
@@ -13,4 +14,5 @@ Gage Moore
 Riley Woolf
 
 Project Manager:
+
 Chief Architect:
