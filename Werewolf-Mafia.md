@@ -12,3 +12,4 @@ Team Members:
 - Nathan Walker.
 - Grant MacGregor.
 - Abel Nelson.
+- Ethan Kerr.
