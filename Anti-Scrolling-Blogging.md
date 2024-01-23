@@ -5,8 +5,11 @@ Idea: Cole Russon
 
 Members:
 Cole Russon
+
 Daria Kukharuk
+
 Gage Moore
+
 Riley Woolf
 
 Project Manager:
