@@ -1,15 +1,15 @@
-I was reminded the other day how long/tedious it can be to play a game like Werewolf or Mafia in a large group of people. I think the sources of the problem are participants not understanding their assigned role, lack of communication between narrator and special roles (who the werewolf/mafia kills or who a special role saves), and the tendency to get off topic. Personally I like to play these type of social deduction games with friends, but whenever these types of issues come up it can disrupt the flow of the game and make it less enjoyable.
+It can be long and tedious to play a game like Werewolf or Mafia in a large group of people. Participants don't understand their assigned role, there's a lack of communication between narrator and special roles (who the werewolf/mafia kills or who a special role saves), and there's a tendency to get off topic. Social deduction games are fun to play with friends, but whenever these types of issues interfere it can disrupt the flow of the game and make it less enjoyable.
 
-I think the solution to these issues is to create an online tool for a narrator to manage a game and participants to play the game. It could be something similar to a Kahoot where one person is the host and others can join based on the game pin. My vision is where the narrator can access everything for running an in person game such as selecting roles to include, receive direction in which roles go first in the night portion of the game, and can set a day-time timer to restrict the players from getting off topic. The player side of the tool will allow players to join a narrator's game, receive a role including a description of their role, select which players to apply the powers of their role to, vote for who to eliminate during the day-time, and view the day-time timer.
+The solution to these issues is to create an online tool where a narrator manages a game and the players within that game. It can be something similar to Kahoot, where one person is the host and others can join with a game PIN. The vision is as follows:
+- The narrator has access to everything for running an in-person game. They can select which roles to include, receive direction for which roles go first in the nighttime portion of the game, and can set a daytime timer to restrict the players from getting off-topic.
+- The players can join a narrator's game, receive a role and a description for said role, select which players to apply the powers of their role to, vote for who to eliminate during the daytime, and view the daytime timer.
 
-This type of project could be scaled up or down depending on time. We could run with the bare-bones version of the game where there are only two factions or the functionality of the narrator/player views could be scaled back. I think it would be interesting to get a small version of the game running and then add in functionality as we test the game.
+This project can be scaled up or down depending on the time we have available. We will start by constructing a bare-bones version of the game with basic narrator and player functionalities and where there are only two factions. We will begin incrementally adding in more features once this small version of the game is up and running without bugs.
 
 Team Members:
-- Logan Tailleur.
-- Calvin Pugmire.
-- Hunter Larson.
-- Andrew Thibaudeau.
-- Nathan Walker.
-- Grant MacGregor.
 - Abel Nelson.
+- Calvin Pugmire.
 - Ethan Kerr.
+- Hunter Larson.
+- Logan Tailleur.
+- Sam Wilks.
