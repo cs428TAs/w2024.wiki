@@ -24,27 +24,14 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 20  | [[Dinner Date]]                                   | 7
 12  | [[HomeChef]]                                      | 8
-22  | [[Song Map]]                                      | 7
 11  | [[Werewolf/Mafia]]                                | 7
 17  | [[Gameboy Emulator]]                              | 6
 28  | [[Quoridor]]                                      | 6
-19  | [[StoryPoint]]                                    | 6
 6   | [[Family Management App]]                         | 5
-13  | [[Flow‐based Graphical Programming Tool]]         | 5
-7   | [[Sensory Overload]]                              | 5
-8   | [[Vertical parkour game]]                         | 5
-26  | [[AI Story Book Generator]]                       | 4
 32  | [[Anti Scrolling Blogging]]                       | 4
 34  | [[Gamified Todo]]                                 | 4
 24  | [[Growth Spurt Components]]                       | 4
-9   | [[NLP Feedback Platform]]                         | 4
-16  | [[Animal Neighborhood Self Improvement App]]      | 3
 42  | [[Code Lingo]]                                    | 3
-15  | [[Gainify(A real Startup)]]                       | 3
 4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
-3   | [[LingoConnect]]                                  | 2
-14  | [[Minecraft Mob Creator]]                         | 2
-23  | [[NoteTaker]]                                     | 2
-38  | [[RecipeSwipe]]                                   | 3
 41  | [[Ward Hopper]]                                   | 3
 
