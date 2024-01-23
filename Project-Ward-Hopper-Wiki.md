@@ -1,0 +1,3 @@
+Introduction
+
+Imagine having a platform similar to "Rate My Professor," but specially tailored for your ward. Welcome to the Ward Hopper App - your go-to discover what your friends and fellow ward members think about different wards. This app geared to provide valuable insights on various aspects of a ward, overall scoring and detailed scoring for specific categories such as Bishop likability, girl-to-guy ratio, much and mingle food, and more.
