@@ -13,6 +13,10 @@ Gage Moore
 
 Riley Woolf
 
+Alex Mercer
+
+Quincy Wilcox
+
 Project Manager:
 
 Chief Architect:
