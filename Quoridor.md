@@ -14,6 +14,9 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Samuel Olausson
   - samolausson@gmail.com
   - (801)-797-4416
+- Ethan Michaelis
+  - ethanmchls@gmail.com
+  - (385)-321-0020
 - TODO: everyone else please add your names
 
 ## Interested Students
