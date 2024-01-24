@@ -3,20 +3,10 @@ The blogging aspect would be open ended - pictures, writing, thoughts, etc.There
 
 Idea: Cole Russon
 
-Members:
-
-Cole Russon
-
-Daria Kukharuk
-
-Gage Moore
-
-Riley Woolf
-
-Alex Mercer
-
-Quincy Wilcox
+Members: Cole Russon, Daria Kukharuk, Gage Moore, Riley Woolf, Alex Mercer, Quincy Wilcox
 
 Project Manager:
 
 Chief Architect:
+
+Weekly Report:
