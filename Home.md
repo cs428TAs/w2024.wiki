@@ -33,5 +33,5 @@ After the deadline for proposals are in, students will put their names on lists 
 9   | [[Growth Spurt Components]]                       | 4
 10  | [[Code Lingo]]                                    | 4
 11  | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 4
-12  | [[Ward Hopper]]                                   | 4
+12  | [[Ward Hopper]]                                   | 5
 
