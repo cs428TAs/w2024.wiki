@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Anti Scrolling Blogging]]                       | 4
 8   | [[Gamified Todo]]                                 | 4
 9   | [[Growth Spurt Components]]                       | 4
-10  | [[Code Lingo]]                                    | 3
-11  | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
-12  | [[Ward Hopper]]                                   | 3
+10  | [[Code Lingo]]                                    | 4
+11  | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 4
+12  | [[Ward Hopper]]                                   | 4
 
