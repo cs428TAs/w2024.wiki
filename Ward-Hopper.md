@@ -4,4 +4,5 @@ Group:
 Sydney Allen,
 Josh Lee,
 Zak Beach,
-Kethura Byrd
+Kethura Byrd,
+Josh Tidwell
