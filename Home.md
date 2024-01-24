@@ -22,16 +22,16 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-20  | [[Dinner Date]]                                   | 7
-12  | [[HomeChef]]                                      | 8
-11  | [[Werewolf/Mafia]]                                | 6
-17  | [[Gameboy Emulator]]                              | 6
-28  | [[Quoridor]]                                      | 6
+1   | [[Dinner Date]]                                   | 7
+2   | [[HomeChef]]                                      | 8
+3   | [[Werewolf/Mafia]]                                | 6
+4   | [[Gameboy Emulator]]                              | 6
+5   | [[Quoridor]]                                      | 6
 6   | [[Family Management App]]                         | 5
-32  | [[Anti Scrolling Blogging]]                       | 4
-34  | [[Gamified Todo]]                                 | 4
-24  | [[Growth Spurt Components]]                       | 4
-42  | [[Code Lingo]]                                    | 3
-4   | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
-41  | [[Ward Hopper]]                                   | 3
+7   | [[Anti Scrolling Blogging]]                       | 4
+8   | [[Gamified Todo]]                                 | 4
+9   | [[Growth Spurt Components]]                       | 4
+10  | [[Code Lingo]]                                    | 3
+11  | [[Twilight Imperium: Pax Magnifica, Bellum Gloriosum]] | 3
+12  | [[Ward Hopper]]                                   | 3
 
