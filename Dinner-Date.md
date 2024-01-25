@@ -3,21 +3,23 @@ Have you ever asked someone where they want to eat and all they can say is "I do
 
 # Summary of features
 ## Connection
-* Connect with a person (or multiple? Possibility for multiple friends or groups? Or focus on one person? Or feature that allows you to click on a person and see shared interests? Notifications for specific people?)
-* Album / collection of similarly liked places? (This would allow for you to connect with multiple people, and look through all the places yall have both liked)
+* Connect with multiple people individually 
+* Click on a friend's profile and see shared food interests
+* Make groups for specific groups of people you eat out with often
+* Create albums of similarly liked places for each group of friends
 ## Interactivity
 A picture of a restaurant slides onto your screen.
-* Swiping one direction is a like, swiping another is a dislike
-* Swiping a third maybe allows scrolling through other pictures of food or the restaurant
+* Swiping up is a like, swiping down is a dislike
+* Swiping left/right allows scrolling through other pictures of food or the restaurant
 * Tapping allows a look at details
 ## Details
 * Location and address
 * Type of food
-* Pricing
+* General pricing
 * Rating
 * Type of dining (fast food, casual dining, semi-formal dining, very formal)
 * Whether they have a drive-through, take out, and / or in-store seating
-* A brief menu? Or a link to one?
+* A brief menu or a link to one
 
 ***
 
