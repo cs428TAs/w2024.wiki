@@ -28,8 +28,12 @@ This project includes the two marked parts of the below Growth Spurt diagram:
 ![GrowthSpurt](https://github.com/cs428TAs/w2024/assets/97248640/db4d7f07-8dda-4fe6-ac4f-6c5b75e54363)
 
 # Team
-Zarin Loosli: **Project Manager**; 
-Hunter Corry: **Chief Architect**; 
-Sam Carlsen: **Development Manager**;  
-Ben Giles: **Test Manager**; Architect
+
+Zarin Loosli: **Project Manager**; Developer, Tester
+
+Hunter Corry: **Chief Architect**; Developer, Tester
+
+Sam Carlsen: **Development Manager**; Tester
+
+Ben Giles: **Test Manager**; Architect, Developer
 
