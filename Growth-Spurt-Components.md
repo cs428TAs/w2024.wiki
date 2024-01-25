@@ -19,7 +19,7 @@ In addition to implementing this cycle, our project also includes the creation o
 
 # The Project (HarvesterGS and ShakerGS)
 
-Our project is to implement the HarvesterGS and ShakerGS components of Growth Spurt for a subset of hint types. While what we describe here represents the core functionality of the broader project, Growth Spurt contains significant extended functionality which we have not addressed here and which falls out of the realistic scope of a semester-long project.
+Our project is to implement the HarvesterGS and ShakerGS components of Growth Spurt for a subset of hint types. While what we describe here represents the core functionality of the broader project, Growth Spurt contains significant extended functionality that we have not addressed here and which falls out of the realistic scope of a semester-long project.
 
 # Diagram
 
@@ -28,4 +28,8 @@ This project includes the two marked parts of the below Growth Spurt diagram:
 ![GrowthSpurt](https://github.com/cs428TAs/w2024/assets/97248640/db4d7f07-8dda-4fe6-ac4f-6c5b75e54363)
 
 # Team
-Sam Carlsen, Hunter Corry, Ben Giles, Zarin Loosli
+Zarin Loosli: **Project Manager**; 
+Hunter Corry: **Chief Architect**; 
+Sam Carlsen: **Development Manager**;  
+Ben Giles: **Test Manager**; Architect
+
