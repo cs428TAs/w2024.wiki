@@ -23,14 +23,8 @@ Core features are the main priority. Additional features are listed for future g
 * Supabase 
 
 
-# Roles
-Project Manager - Nathan
-Chief Architect - Kylie
-Developer - Andrew
-Developer - Ryan
-
 # Members:
-- Nathan Walker
-- Andrew Thibaudeau
-- Ryan Harper
-- Kylie Callaway
+- Nathan Walker (Project Manager)
+- Andrew Thibaudeau (Developer)
+- Ryan Harper (Developer)
+- Kylie Callaway (Chief Architect)
