@@ -3,3 +3,5 @@ We want to build a DuoLingo style app for Software Engineers for interview prep,
 Collin Webb
 Seth Remer
 Nate Skonnard
+
+![](https://lh5.googleusercontent.com/XK4z-QoxALSg17bYdhIMOibaqLfvUZprhDrfzFatphXGOfIw5R4okaHXagBh8je_Sn0bQqji5xVotkwleqNZVto=w1280)
