@@ -16,12 +16,20 @@ Core features are the main priority. Additional features are listed for future g
 
 # Technologies
 ## Frontend
-
+* Flutter
+* Dart
 
 ## Backend
 
 
 ## Database
+
+
+# Roles
+Project Manager - Nathan
+Chief Architect - Kylie
+Developer - Andrew
+Developer - Ryan
 
 # Members:
 - Nathan Walker
