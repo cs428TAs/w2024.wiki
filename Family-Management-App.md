@@ -7,13 +7,8 @@ A friend of mine gave me this idea a while back. The idea is an app for parents 
 * Family calendar/schedule builder
 * More...
 
-Proposed by: Andrew Thibaudeau
-
-Interest:
-
+Members:
 - Nathan Walker
-- Anson Savage
-- Logan Tailleur
+- Andrew Thibaudeau
 - Ryan Harper
-- Josh Tidwell
 - Kylie Callaway
