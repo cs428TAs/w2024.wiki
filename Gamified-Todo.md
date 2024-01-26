@@ -20,12 +20,12 @@ Tasks vs Reoccuring tasks (habits)
  - Date to complete by / when it occurs
  - Importance/Difficulty level --> Points
 
-Different lists/groups of tasks
+Different lists/groups of tasks\n
 
 Game part
-To do list ------> Points -----> Game
+To do list ------> Points -----> Game\n
 
-Notifications
+Notifications\n
 
 
 ### How to organize everything:
