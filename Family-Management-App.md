@@ -21,6 +21,8 @@ Core features are the main priority. Additional features are listed for future g
 ## Backend
 
 
+## Database
+
 # Members:
 - Nathan Walker
 - Andrew Thibaudeau
