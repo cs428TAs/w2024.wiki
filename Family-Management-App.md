@@ -22,8 +22,6 @@ Core features are the main priority. Additional features are listed for future g
 ## Backend
 * Supabase 
 
-## Database
-* Supabase
 
 # Roles
 Project Manager - Nathan
