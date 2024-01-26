@@ -10,11 +10,11 @@
 ## Project Description
 Basically a simple web app that makes it easy to do a daily planning adding todos really simply and rewards you for completing your todo's for the day. It will need lists to complete for each todo, and a fun interface that is super simple and easy to set up to be used daily. Hopefully add some reminders as well to get good habits going.
 
-# Develop in:
+### Develop in:
 Flask/Python
 Java android app
 
-# Features:
+### Features:
 Tasks vs Reoccuring tasks (habits)
  - Name
  - Date to complete by / when it occurs
@@ -28,7 +28,7 @@ To do list ------> Points -----> Game
 Notifications
 
 
-# How to organize everything:
+### How to organize everything:
 needs repo
 -manual
 -jetbrains
