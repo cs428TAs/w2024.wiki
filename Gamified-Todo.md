@@ -29,11 +29,11 @@ Notifications\n
 
 
 ### How to organize everything:
-needs repo
--manual
--jetbrains
--notion
--trello board
+needs repo\n
+- manual
+- jetbrains
+- notion
+- trello board
 
 ## Organization Chart 
 due Feb 4
