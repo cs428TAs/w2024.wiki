@@ -5,11 +5,11 @@ Ward Hopper is an application similar to Rate My Professor, but it's for rating 
 
 ## Key Features
 
-- Bishop Likability Rating: This feature provides insights into leadership and guidance offered.
-- Girl-to-Guy Ratio: This feature allows users to understand the demographic makeup of the ward, particularly ratio of females to males. 
-- Munch and Mingle: This feature gathers the data on the community aspects of the ward social gatherings
-- User Reviews and Ratings: This feature allows the users to rate and also leave their personal experiences, covering various aspects of their ward community, activities and atmosphere. 
-- Ward Browsing Feature: This feature allows users to browse through the reviews and ratings for those members who are seeking for a change of ward.
+1. Bishop Likability Rating: This feature provides insights into leadership and guidance offered.
+1. Girl-to-Guy Ratio: This feature allows users to understand the demographic makeup of the ward, particularly ratio of females to males. 
+1. Munch and Mingle: This feature gathers the data on the community aspects of the ward social gatherings
+1. User Reviews and Ratings: This feature allows the users to rate and also leave their personal experiences, covering various aspects of their ward community, activities and atmosphere. 
+1. Ward Browsing Feature: This feature allows users to browse through the reviews and ratings for those members who are seeking for a change of ward.
 
 
 ## Key Technologies
