@@ -19,7 +19,7 @@ Core features are the main priority. Additional features are listed for future g
 * Flutter
 * Dart
 
-## Backend
+## Backend/Database
 * Supabase 
 
 
