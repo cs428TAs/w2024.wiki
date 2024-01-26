@@ -3,16 +3,24 @@ A friend of mine gave me this idea a while back. The idea is an app for parents 
 
 # Feature List
 ## Core
-* Family account - parents as admin
+* Create a family account
 * Add family members as entities
 * Chore management
 * Reward system (earn points for completing tasks)
 
 ## Additional
-* Family calendar/schedule builder
+* Family calendar (Google Calendar)
 * Meal planning
+* Parental controls
 
-Members:
+# Technologies
+## Frontend
+
+
+## Backend
+
+
+# Members:
 - Nathan Walker
 - Andrew Thibaudeau
 - Ryan Harper
