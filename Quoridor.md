@@ -8,6 +8,9 @@ The idea is to make a video game version of Quoridor so you can play with others
 ## How To Play
 Quoridor is a board game played with two or four players. The point of the game is to be the first to get your pawn to the opposite end of the board. On your turn you can either move your piece or place a barrier. When placing a barrier, you must leave at least one path from each pawn to their destination. With two players, each gets 10 barriers that they can place.
 
+### Rulebook
+[Rulebook](https://cdn.1j1ju.com/medias/fe/36/08-quoridor-rulebook.pdf)
+
 [Amazon link](https://www.amazon.com/GIGAMIC-GCQO-Quoridor/dp/B00001NTXN)
 
 ## Team Members
@@ -23,3 +26,14 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Michael Perkins
   - mikeperkinsmdp@gmail.com
   - (801)889.0304
+
+## Front End
+- React
+- Tailwind
+
+## Back End
+- Node
+- Express
+- Socket.io
+
+
