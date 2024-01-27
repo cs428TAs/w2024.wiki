@@ -29,7 +29,7 @@ Notifications\n
 
 
 ### How to organize everything:
-needs repo\n
+needs repo
 - manual
 - jetbrains
 - notion
