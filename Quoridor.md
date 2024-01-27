@@ -36,4 +36,11 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Express
 - Socket.io
 
+## Milestones
+- Server administration and getting initial setup
+- 2 Player, working on a local machine
+- Asset creation
+- Multiplayer and game lobby
+- Store user data
+- Game logic and rules
 
