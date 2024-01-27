@@ -1,6 +1,6 @@
 # Idea
 
-We want to build a daily-dose learning app Software Engineers for interview prep, syntax practice, algorithms, etc. We want to give SE's and eventually other fields an app to continually learn in a quick, gamified way throughout the day. There are plenty of apps out there that teach coding basics, but there isn't one that solidifies complex topics and helps seasonsed SEs continually learn.
+We want to build a daily-dose learning app Software Engineers for interview prep, syntax practice, algorithms, etc. We want to give SE's and eventually other fields an app to continually learn in a quick, gamified way throughout the day. There are plenty of apps out there that teach coding basics, but there isn't one that solidifies complex topics and helps seasonsed SEs continually learn. It's by small and simple means that great things are brought to pass and we want to deliver a small, beneficial experience daily to SEs to build confidence and knowledge.
 
 # Features
 
