@@ -1,7 +1,39 @@
-We want to build a DuoLingo style app for Software Engineers for interview prep, syntax practice, algorithms, etc. to give SE's a 'daily-dose' style app of exposure to new concepts and to solidify learned concepts.
+# Idea
+
+We want to build a daily-dose learning app Software Engineers for interview prep, syntax practice, algorithms, etc. We want to give SE's and eventually other fields an app to continually learn in a quick, gamified way throughout the day. There are plenty of apps out there that teach coding basics, but there isn't one that solidifies complex topics and helps seasonsed SEs continually learn.
+
+# Features
+
+## Topics
+
+* Algorithmic/Problem Solving
+* Common Interview
+* Syntax
+* Infrastructure/Cloud
+
+## Delivery Methods
+
+* Multiple Choice
+* Fill in the blank
+* Drag and Drop
+* FRQ + LLM
+
+# Tech Stack
+
+We are currently deciding what our tech stack will officially look like. But, we have some ideas
+* React Native
+* AWS
+* JavaScript/TypeScript
+* iOS, Android, Web
+
+# Members
 
 Collin Webb
 Seth Remer
 Nate Skonnard
+Anson Savage
+Ethan Low
+Jackson Harwood
+Jared Devenport
 
 ![](https://lh5.googleusercontent.com/XK4z-QoxALSg17bYdhIMOibaqLfvUZprhDrfzFatphXGOfIw5R4okaHXagBh8je_Sn0bQqji5xVotkwleqNZVto=w1280)
