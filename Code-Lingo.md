@@ -4,6 +4,8 @@ We want to build a daily-dose learning app Software Engineers for interview prep
 
 # Features
 
+Our main feature will be the ability to take 5-10 minute quizzes to solve problems/understand problems in preparation for engineering tasks on the job or technical interviews.
+
 ## Topics
 
 * Algorithmic/Problem Solving
