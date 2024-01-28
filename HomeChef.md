@@ -27,5 +27,4 @@ This list is a vision of the application's potential. In no way does this mean t
 * Emily Asplund
 * Nat Poulson
 * Amy Techavimol
-* Julia Routh
 * Rachel Perrier
