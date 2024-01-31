@@ -1,18 +1,18 @@
 ```mermaid
 flowchart BT;
-  pm["`**Project Manager** Zarin Loosli`"];
-  ca["`**Chief Architect** Hunter Corry`"];
-  a["`**Architect** Ben Giles`"];
-  dm["`**Development Manager** Sam Carlsen`"];
-  tm["`**Testing Manager** Ben Giles`"];
-  d["`**Developer** Zarin Loosli Hunter Corry Ben Giles`"];
-  t["`**Tester** Hunter Corry Sam Carlsen Zarin Loosli`"];
-  ca --> pm;
-  pm --> ca;
+  pm["<strong>Project Manager</strong><br> Zarin Loosli"];
+  ca["<strong>Chief Architect</strong><br> Hunter Corry"];
+  a["<strong>Architect</strong><br> Ben Giles"];
+  dm["<strong>Development Manager</strong><br> Sam Carlsen"];
+  tm["<strong>Testing Manager</strong><br> Ben Giles"];
+  d["<strong>Developer</strong><br> Zarin Loosli<br> Hunter Corry<br> Ben Giles`"];
+  t["<strong>Tester</strong><br> Hunter Corry<br> Sam Carlsen<br> Zarin Loosli"];
+  %% ca <--> pm;
+  %% pm --- ca;
   dm --> pm;
   dm --> ca;
   tm --> dm;
-  a ---> ca;
+  a --> ca;
   d --> dm;
   t --> tm;
 ```
