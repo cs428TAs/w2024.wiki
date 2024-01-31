@@ -10,10 +10,15 @@ The blogging aspect would be open ended - pictures, writing, thoughts, etc.There
 
 # Team Members/Roles
 Cole Russon | _Chief Architect_
+
 Riley Woolf | _Project Manager_
+
 Daria Kukharuk |
+
 Gage Moore |
+
 Alex Mercer | 
+
 Quincy Wilcox |
 
 # Reports
