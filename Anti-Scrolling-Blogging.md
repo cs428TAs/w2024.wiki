@@ -21,7 +21,7 @@ Cole Russon | _Chief Architect_
 Riley Woolf | _Project Manager_  
 Daria Kukharuk |  
 Gage Moore |  
-Alex Mercer |   _Frontend Developer_
+Alex Mercer | _Frontend Developer_   
 Quincy Wilcox |
 
 # Reports
