@@ -8,6 +8,11 @@ The blogging aspect would be open ended - pictures, writing, thoughts, etc.There
 - Friends and their associated links
 - Creation page
 
+# Technology
+- React JavaScript Website Frontend
+- Possibly Dotnet Core Backend
+- AWS Data Management
+
 # Team Members/Roles
 Cole Russon | _Chief Architect_
 
