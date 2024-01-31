@@ -14,6 +14,7 @@ The blogging aspect would be open ended - pictures, writing, thoughts, etc.There
 
 # Team Resources
 Team Notes:
+
 Project Repository:
 
 # Team Members/Roles
