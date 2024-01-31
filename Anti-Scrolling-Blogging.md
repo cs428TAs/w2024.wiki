@@ -20,7 +20,7 @@ Project Repository:
 Cole Russon | _Chief Architect_  
 Riley Woolf | _Project Manager_  
 Daria Kukharuk |  
-Gage Moore |  
+Gage Moore | _Developer_   
 Alex Mercer | _Frontend Developer_   
 Quincy Wilcox |
 
