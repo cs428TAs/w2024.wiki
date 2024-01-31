@@ -35,7 +35,7 @@ flowchart BT;
   a["<strong>Architect</strong><br> Ben Giles"];
   dm["<strong>Development Manager</strong><br> Sam Carlsen"];
   tm["<strong>Testing Manager</strong><br> Ben Giles"];
-  d["<strong>Developer</strong><br> Zarin Loosli<br> Hunter Corry<br> Ben Giles`"];
+  d["<strong>Developer</strong><br> Zarin Loosli<br> Hunter Corry<br> Ben Giles"];
   t["<strong>Tester</strong><br> Hunter Corry<br> Sam Carlsen<br> Zarin Loosli"];
   %% ca <--> pm;
   %% pm --- ca;
