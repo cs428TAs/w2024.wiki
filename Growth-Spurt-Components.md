@@ -34,6 +34,7 @@ graph TD;
   pm["Zarin Loosli (Project Manager)"];
   sa["Hunter Corry (Software Architect)"];
   pm --> sa
+  sa --> pm
 ```
 
 Zarin Loosli: **Project Manager**; Developer, Tester
