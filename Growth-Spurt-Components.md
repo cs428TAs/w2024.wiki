@@ -1,3 +1,31 @@
+```mermaid
+flowchart BT;
+  pm["`**Project Manager** Zarin Loosli`"];
+  ca["`**Chief Architect** Hunter Corry`"];
+  a["`**Architect** Ben Giles`"];
+  dm["`**Development Manager** Sam Carlsen`"];
+  tm["`**Testing Manager** Ben Giles`"];
+  d["`**Developer** Zarin Loosli Hunter Corry Ben Giles`"];
+  t["`**Tester** Hunter Corry Sam Carlsen Zarin Loosli`"];
+  ca --> pm;
+  pm --> ca;
+  dm --> pm;
+  dm --> ca;
+  tm --> dm;
+  a ---> ca;
+  d --> dm;
+  t --> tm;
+```
+
+Zarin Loosli: **Project Manager**; Developer, Tester
+
+Hunter Corry: **Chief Architect**; Developer, Tester
+
+Sam Carlsen: **Development Manager**; Tester
+
+Ben Giles: **Test Manager**; Architect, Developer
+
+
 # NOTE TO READER
 Due to the fact that this project is part of a research lab, **we have chosen to limit the team to the four currently signed up.** If you still find this project utterly fascinating (this would be remarkably flattering) email me at carlsensam1@gmail.com and we can discuss possible arrangements.
 
@@ -28,32 +56,3 @@ This project includes the two marked parts of the below Growth Spurt diagram:
 ![GrowthSpurt](https://github.com/cs428TAs/w2024/assets/97248640/db4d7f07-8dda-4fe6-ac4f-6c5b75e54363)
 
 # Team
-
-```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart TD;
-  pm["`**Project Manager** Zarin Loosli`"];
-  ca["`**Chief Architect** Hunter Corry`"];
-  a["`**Architect** Ben Giles`"];
-  dm["`**Development Manager** Sam Carlsen`"];
-  tm["`**Testing Manager** Ben Giles`"];
-  d["`**Developer** Zarin Loosli Hunter Corry Ben Giles`"];
-  t["`**Tester** Hunter Corry Sam Carlsen Zarin Loosli`"];
-  ca <--> pm;
-  pm --> dm;
-  ca --> dm;
-  dm --> tm;
-  ca --> a;
-  dm --> d;
-  tm --> t;
-```
-  pm --> ca;
-
-Zarin Loosli: **Project Manager**; Developer, Tester
-
-Hunter Corry: **Chief Architect**; Developer, Tester
-
-Sam Carlsen: **Development Manager**; Tester
-
-Ben Giles: **Test Manager**; Architect, Developer
-
