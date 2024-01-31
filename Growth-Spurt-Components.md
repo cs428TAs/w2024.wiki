@@ -31,10 +31,21 @@ This project includes the two marked parts of the below Growth Spurt diagram:
 
 ```mermaid
 graph TD;
-  pm["Zarin Loosli (Project Manager)"];
-  sa["Hunter Corry (Software Architect)"];
-  pm --> sa
-  sa --> pm
+  pm["`**Project Manager** Zarin Loosli`"];
+  ca["`**Chief Architect** Hunter Corry`"];
+  a["`**Architect** Ben Giles`"];
+  dm["`**Development Manager** Sam Carlsen`"];
+  tm["`**Testing Manager** Ben Giles`"];
+  d["`**Developer** Zarin Loosli Hunter Corry Ben Giles`"];
+  t["`**Tester** Hunter Corry Sam Carlsen Zarin Loosli`"];
+  ca --> pm;
+  pm --> ca;
+  pm --> dm;
+  ca --> dm;
+  dm --> tm;
+  ca --> a;
+  dm --> d;
+  tm --> t;
 ```
 
 Zarin Loosli: **Project Manager**; Developer, Tester
