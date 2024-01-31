@@ -30,6 +30,7 @@ This project includes the two marked parts of the below Growth Spurt diagram:
 # Team
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD;
   pm["`**Project Manager** Zarin Loosli`"];
   ca["`**Chief Architect** Hunter Corry`"];
