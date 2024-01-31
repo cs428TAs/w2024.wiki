@@ -46,3 +46,7 @@ flowchart BT;
   d --> dm;
   t --> tm;
 ```
+
+## Role descriptions
+
+**Project Manager:** Primary interface between the TAs and the team. Responsible for keeping track of assignments and deadlines.
