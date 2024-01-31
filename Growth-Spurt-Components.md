@@ -29,6 +29,13 @@ This project includes the two marked parts of the below Growth Spurt diagram:
 
 # Team
 
+```mermaid
+graph TD;
+  pm["Zarin Loosli (Project Manager)"];
+  sa["Hunter Corry (Software Architect)"];
+  pm --> sa
+```
+
 Zarin Loosli: **Project Manager**; Developer, Tester
 
 Hunter Corry: **Chief Architect**; Developer, Tester
