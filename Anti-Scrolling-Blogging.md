@@ -9,9 +9,12 @@ The blogging aspect would be open ended - pictures, writing, thoughts, etc.There
 - Creation page
 
 # Technology
-- React JavaScript Website Frontend
-- Possibly Dotnet Core Backend
-- AWS Data Management
+- React/ReactQuery JavaScript Website
+- AWS Database Management
+
+# Team Resources
+Team Notes:
+Project Repository:
 
 # Team Members/Roles
 Cole Russon | _Chief Architect_
