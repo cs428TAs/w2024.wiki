@@ -38,8 +38,7 @@ flowchart TD;
   tm["`**Testing Manager** Ben Giles`"];
   d["`**Developer** Zarin Loosli Hunter Corry Ben Giles`"];
   t["`**Tester** Hunter Corry Sam Carlsen Zarin Loosli`"];
-  ca --> pm;
-  pm --> ca;
+  ca <--> pm;
   pm --> dm;
   ca --> dm;
   dm --> tm;
@@ -47,6 +46,7 @@ flowchart TD;
   dm --> d;
   tm --> t;
 ```
+  pm --> ca;
 
 Zarin Loosli: **Project Manager**; Developer, Tester
 
