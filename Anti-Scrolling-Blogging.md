@@ -13,21 +13,15 @@ The blogging aspect would be open ended - pictures, writing, thoughts, etc.There
 - AWS Database Management
 
 # Team Resources
-Team Notes:
-
+Team Notes:  
 Project Repository:
 
 # Team Members/Roles
-Cole Russon | _Chief Architect_
-
-Riley Woolf | _Project Manager_
-
-Daria Kukharuk |
-
-Gage Moore |
-
-Alex Mercer | 
-
+Cole Russon | _Chief Architect_  
+Riley Woolf | _Project Manager_  
+Daria Kukharuk |  
+Gage Moore |  
+Alex Mercer |   
 Quincy Wilcox |
 
 # Reports
