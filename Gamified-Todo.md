@@ -9,7 +9,7 @@
 
 ## Project Description
 Basically a simple web app that makes it easy to do a daily planning adding todos really simply and rewards you for completing your todo's for the day. It will need lists to complete for each todo, and a fun interface that is super simple and easy to set up to be used daily. Hopefully add some reminders as well to get good habits going.
-
+<details close>
 ### Develop in:
  - Flask/Python
  - Java android app
@@ -33,6 +33,10 @@ Notifications
 - jetbrains
 - notion
 - trello board
+</details>
+
+
+
 
 ## Organization Chart 
 The Gamifiy ToDo App will be broken into 3 teams: Management Team (project manager and chief architect), Front End Team, and Back End. The connection between all will be Quality Assurance to ensure proper testing done in both ends of the product.
