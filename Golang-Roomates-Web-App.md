@@ -1,3 +1,6 @@
+# Roles Document and Org. Chart
+See other wiki [here](https://github.com/xanjohns/roomies/wiki/Roles)
+
 # Overview
 This will be a web app that can be used for by roommates when they move in together to facilitate common tasks. The backend will be in Go, but frontend will likely be custom HTML/CSS
 
