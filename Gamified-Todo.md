@@ -11,7 +11,8 @@
 Basically a simple web app that makes it easy to do a daily planning adding todos really simply and rewards you for completing your todo's for the day. It will need lists to complete for each todo, and a fun interface that is super simple and easy to set up to be used daily. Hopefully add some reminders as well to get good habits going.
 
 <details close>
-<summary>Details</summary>
+<summary>More Details</summary>
+
 ### Develop in:
  - Flask/Python
  - Java android app
@@ -44,14 +45,28 @@ Notifications
 The Gamifiy ToDo App will be broken into 3 teams: Management Team (project manager and chief architect), Front End Team, and Back End. The connection between all will be Quality Assurance to ensure proper testing done in both ends of the product.
 
 Project Manager: Julia Routh
+ - Handle tasks and planning for each team
+ - Works with Chief Architect to prioitize features and keep the project on schedule
+ - Handle status reports at the end of each week
 
 Chief Architect: Kaden Klein
+ - Final word on design decisions and implementations
+ - Responsible for creating a conherent design that maintains conceptual integrity
+
 
 Quality Assurance: Kenneth Salomonson
+ - Create test plans for front and back end
+ - Implement unit, integration, and system testing
+ - Ensure there is no technical debt (ex coding standard)
+ - Communicate with both ends and Chief Architect to make system parts easily integrateable
 
 Front End: Jacob Brown and Tyler Pearson
+ - Responsible for the design and implementation of mobile application
+ - Coordinates with Back End about the availability of API's to populate data
 
 Back End: Weston Smith and Zach Driskill
+ - Responsible for the implementation of a web server to populate our mobile front end with data
+ - Communicate with Chief Architect to create correct API's for front end
 
 ## Status Reports
 due every week
