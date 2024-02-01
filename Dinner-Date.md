@@ -30,7 +30,7 @@ A picture of a restaurant slides onto your screen.
 - Kaleb Ho Ching
 - Harrison Winslow
 
-# Org Chart
+# Org Chart:
 
 ![](https://cdn.discordapp.com/attachments/1199123281450635375/1202418667820945408/Org_Chart.jpg?ex=65cd62a6&is=65baeda6&hm=adf99593c8e24aa023c823d0d5049b8f62753ee81b0b20d5844c893af53c7fd9&)
 
