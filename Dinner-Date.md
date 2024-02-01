@@ -29,3 +29,15 @@ A picture of a restaurant slides onto your screen.
 - Kimball George
 - Kaleb Ho Ching
 - Harrison Winslow
+
+# Team Role Definitions:
+Project Manager: Plan and execute software development projects, ensuring they are completed on time and within budget. Take care of completing the Status Report each week.
+
+Chief Architect: Define and lead the overall technical vision and architecture of the software projects.
+
+Back-End Lead: Lead the back-end development team in designing and implementing server-side logic and databases. Ensure the performance, scalability, and security of back-end applications.
+
+Front-End Lead: Lead the front-end development team in designing and implementing user interfaces. Collaborate with designers and back-end developers to ensure seamless integration of front-end components.
+
+Bridge Developer: Bridge the gap between front-end and back-end. Help with integration between the two.
+
