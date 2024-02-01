@@ -25,18 +25,27 @@ Different lists/groups of tasks
 Game part
 To do list ------> Points -----> Game\n
 
-Notifications\n
+Notifications
 
 
-### How to organize everything:
-needs repo
+### Plan for tasks organization:
 - manual
 - jetbrains
 - notion
 - trello board
 
 ## Organization Chart 
-due Feb 4
+The Gamifiy ToDo App will be broken into 3 teams: Management Team (project manager and chief architect), Front End Team, and Back End. The connection between all will be Quality Assurance to ensure proper testing done in both ends of the product.
+
+Project Manager: Julia Routh
+
+Chief Architect: Kaden Klein
+
+Quality Assurance: Kenneth Salomonson
+
+Front End: Jacob Brown and Tyler Pearson
+
+Back End: Weston Smith and Zach Driskill
 
 ## Status Reports
 due every week
