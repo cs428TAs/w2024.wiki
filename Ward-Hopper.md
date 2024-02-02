@@ -28,6 +28,15 @@ Ward Hopper is an application similar to Rate My Professor, but it's for rating 
 
 ## Role Definitions
 
+Project Manager: Plan and execute software development projects, ensuring they are completed on time and within budget. Take care of completing the Status Report each week.
+
+Chief Architect: Define and lead the overall technical vision and architecture of the software projects.
+
+Back-End Developer: Lead the back-end development team in designing and implementing server-side logic and application integration. Ensure the performance, scalability, and security of back-end applications.
+
+Front-End Developer: Lead the front-end development team in designing and implementing user interfaces. Collaborate with designers and back-end developers to ensure seamless integration of front-end components.
+
+Lead Developer: Oversees technical aspects of project from coding to architecture to ensure smooth project execution and deadlines are met.
 
 ## Status Reports
 
