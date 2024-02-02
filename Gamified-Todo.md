@@ -42,6 +42,9 @@ Notifications
 
 
 ## Organization Chart 
+
+![Minimalist Colorful Organizational Structure List Graph](https://github.com/cs428TAs/w2024/assets/99697554/7dc2f8e4-e4f4-4954-9c71-ba16551e2f2e)
+
 The Gamifiy ToDo App will be broken into 3 teams: Management Team (project manager and chief architect), Front End Team, and Back End. The connection between all will be Quality Assurance to ensure proper testing done in both ends of the product.
 
 Project Manager: Julia Routh
