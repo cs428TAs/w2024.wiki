@@ -20,6 +20,19 @@ The best part is that if you plan the recipes, a grocery list can be generated f
 # Org Chart 
 ![Org chart](https://github.com/cs428TAs/w2024/assets/77408957/9fe493bd-f234-4f9c-b417-608ead692f2a)
 
+# Role Responsibilities
+
+| Role                       | Responsibilities                                                                                                                |
+|-----------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+| Product Manager             | - Define product vision and strategy<br>- Develop product roadmaps<br>- Coordinate with team members to assign weekly tasks                                        |
+| Chief Architect             | - Define and maintain the overall architecture<br>- Ensure technical consistency and guide technology decisions across project<br>- Review newly added code                             |
+| Frontend Architect          | - Design and oversee the frontend architecture<br>- Design and implement UI features for effective user experiences<br>- Ensure frontend code quality and best practices                           |
+| Backend Architect           | - Design and oversee the backend architecture<br>- Optimize system performance and scalability<br>- Implement and enforce backend development standards                                  |
+| Quality Assurance Manager   | - Develop and implement QA strategies and processes<br>- Ensure product quality through testing and validation<br>- Log and report any bug and issues found                                          |
+| Deployment Manager          | - Plan and execute deployment processes<br>- Ensure smooth and reliable code deployment                                    |
+| Frontend Developer          | - Implement user interfaces based on design specifications<br>- Collaborate with designers and architects<br>- Debug and optimize frontend code                                            |
+| Backend Developer           | - Develop server-side logic and APIs<br>- Optimize backend code for performance and scalability                                    |
+
 
 # Key Features
 ***
