@@ -17,7 +17,7 @@ Ward Hopper is an application similar to Rate My Professor, but it's for rating 
 
 ## Organization Chart
 
-![orgchart](https://drive.google.com/file/d/1MlKyydN6H57Xmrq3TPWYkemV2ctBjbJC/view?usp=sharing)
+![Org Chart](https://drive.google.com/file/d/1MlKyydN6H57Xmrq3TPWYkemV2ctBjbJC/view?usp=sharing)
 
 ## Team Members
 - Sydney Allen
