@@ -9,6 +9,18 @@ All the ingredients you buy are uploaded into your virtual pantry using the barc
 
 The best part is that if you plan the recipes, a grocery list can be generated for your ease when shopping. Consider this the one-stop shop for finding the right recipe.
 
+# Team:
+* Austin Clarke
+* Seth Fredrickson
+* Emily Asplund
+* Nat Poulson
+* Amy Techavimol
+* Rachel Perrier
+
+# Org Chart 
+![Org chart](https://github.com/cs428TAs/w2024/assets/77408957/9fe493bd-f234-4f9c-b417-608ead692f2a)
+
+
 # Key Features
 ***
 This list is a vision of the application's potential. In no way does this mean that everything will be done during the semester.
@@ -21,10 +33,3 @@ This list is a vision of the application's potential. In no way does this mean t
 6. Grocery List
 7. Add personal recipes
 
-# Team:
-* Austin Clarke
-* Seth Fredrickson
-* Emily Asplund
-* Nat Poulson
-* Amy Techavimol
-* Rachel Perrier
