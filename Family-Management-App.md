@@ -2,11 +2,20 @@
 
 The idea of this project is to create an app for parents to manage schedules, chores, incentives, and rewards for their kids. I grew up with random chore schedules on a sheet of paper that never lasted. Family planning for a family of 8 was a huge endeavor every week, trying to manage everyone's busy schedules and keep track of everything. The friend who gave me the idea said his sister would die for something like this to help with her family, so I thought it would make a great project.
 
-# Resources
 
-* [Team Meeting Notes](https://drive.google.com/drive/folders/1csmw0Z74vGDFJxcxIrFRjFqyae1fqSnZ?usp=sharing)
-* [Repository](https://github.com/Delta-Apps-LLC/togetherly)
-* [Task Board](https://github.com/orgs/Delta-Apps-LLC/projects/4)
+# Weekly Status Reports
+
+Each week's status report will run from the start of the previous Friday to the end of Thursday that week. A link to the most recent status report can be found below, with previous weeks available in the collapsible section beneath it.
+
+**Current Status Report:** [26 January to 1 February 2024](https://docs.google.com/spreadsheets/d/1-7EuYGh-rk8Q916AEtS0vH1RGSCERnFD/edit?usp=drive_link&ouid=103392720121892855818&rtpof=true&sd=true)
+
+<details>
+<summary><b>Previous Status Reports</b></summary>
+
+*No previous status reports exist at the moment.*
+
+</details>
+
 
 # Team Organization
 
@@ -69,14 +78,14 @@ Ryan Harper | *Database Developer*
 
 The core features listed below will be our first priority. Additional features are also listed as possible paths for future growth and expansion.
 
-## Core
+## Core Features
 
 * Create and manage family groups
 * Add family members with different roles
 * Chore management
 * Reward system (earn points for completing tasks, spend points on prizes defined by parents)
 
-## Additional
+## Potential Future Features
 
 * Family calendar (integration with Google Calendar)
 * Meal planning
@@ -93,3 +102,10 @@ The core features listed below will be our first priority. Additional features a
 ## Backend
 
 * Database: Supabase
+
+
+# Other Resources
+
+* [Team Meeting Notes](https://drive.google.com/drive/folders/1csmw0Z74vGDFJxcxIrFRjFqyae1fqSnZ?usp=sharing)
+* [Repository](https://github.com/Delta-Apps-LLC/togetherly)
+* [Task Board](https://github.com/orgs/Delta-Apps-LLC/projects/4)
