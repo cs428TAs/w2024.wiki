@@ -31,7 +31,7 @@ The best part is that if you plan the recipes, a grocery list can be generated f
 | Quality Assurance Manager   | - Develop and implement QA strategies and processes<br>- Ensure product quality through testing and validation<br>- Log and report any bug and issues found                                          |
 | Deployment Manager          | - Plan and execute deployment processes<br>- Ensure smooth and reliable code deployment                                    |
 | Frontend Developer          | - Implement user interfaces based on design specifications<br>- Collaborate with designers and architects<br>- Debug and optimize frontend code                                            |
-| Backend Developer           | - Develop server-side logic and APIs<br>- Optimize backend code for performance and scalability                                    |
+| Backend Developer           | - Develop server-side logic and APIs<br>- Optimize backend code for performance and scalability<br>- Design and implement a database that can handle necessary data queries                                   |
 
 
 # Key Features
