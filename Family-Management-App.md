@@ -1,10 +1,12 @@
 # Description
+
 The idea of this project is to create an app for parents to manage schedules, chores, incentives, and rewards for their kids. I grew up with random chore schedules on a sheet of paper that never lasted. Family planning for a family of 8 was a huge endeavor every week, trying to manage everyone's busy schedules and keep track of everything. The friend who gave me the idea said his sister would die for something like this to help with her family, so I thought it would make a great project.
 
 # Resources
 
 * [Team Meeting Notes](https://drive.google.com/drive/folders/1csmw0Z74vGDFJxcxIrFRjFqyae1fqSnZ?usp=sharing)
-* [Project Repository](https://github.com/Delta-Apps-LLC/togetherly)
+* [Repository](https://github.com/Delta-Apps-LLC/togetherly)
+* [Task Board](https://github.com/orgs/Delta-Apps-LLC/projects/4)
 
 # Team Organization
 
