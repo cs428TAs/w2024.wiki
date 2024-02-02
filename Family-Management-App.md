@@ -91,8 +91,3 @@ The core features listed below will be our first priority. Additional features a
 ## Backend
 
 * Database: Supabase
-
-
-# Team Members and Roles
-
-
