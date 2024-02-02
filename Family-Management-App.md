@@ -81,9 +81,11 @@ The core features listed below will be our first priority. Additional features a
 ## Core Features
 
 * Create and manage family groups
-* Add family members with different roles
+* Add family members as parents or children
 * Chore management
-* Reward system (earn points for completing tasks, spend points on prizes defined by parents)
+* Reward system
+    * Children earn points for completing tasks
+    * Children can spend points on prizes defined by parents
 
 ## Potential Future Features
 
