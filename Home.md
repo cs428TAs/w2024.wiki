@@ -27,7 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Werewolf/Mafia]]                                | 6
 4   | [[Gameboy Emulator]]                              | 6
 5   | [[Quoridor]]                                      | 4
-6   | [[Family Management App]]                         | 4
+6   | [[Togetherly]]                                    | 4
 7   | [[Anti Scrolling Blogging]]                       | 6
 8   | [[Gamified Todo]]                                 | 7
 9   | [[Growth Spurt Components]]                       | 4
