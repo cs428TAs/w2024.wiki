@@ -1,12 +1,67 @@
 # Description
 The idea of this project is to create an app for parents to manage schedules, chores, incentives, and rewards for their kids. I grew up with random chore schedules on a sheet of paper that never lasted. Family planning for a family of 8 was a huge endeavor every week, trying to manage everyone's busy schedules and keep track of everything. The friend who gave me the idea said his sister would die for something like this to help with her family, so I thought it would make a great project.
 
+# Resources
 
-# Team Resources
+* [Team Meeting Notes](https://drive.google.com/drive/folders/1csmw0Z74vGDFJxcxIrFRjFqyae1fqSnZ?usp=sharing)
+* [Project Repository](https://github.com/Delta-Apps-LLC/togetherly)
 
-* [Meeting Notes](https://drive.google.com/drive/folders/1csmw0Z74vGDFJxcxIrFRjFqyae1fqSnZ?usp=sharing)
-* Project Repository (TBD)
+# Team Organization
 
+Nathan Walker | *Project Manager, Quality Assurance Lead*  
+Kylie Callaway | *Chief Architect, Library & Configuration Manager*  
+Andrew Thibaudeau | *UI Designer, Front-end Business Logic Developer*  
+Ryan Harper | *Database Developer*
+
+## Org Chart
+
+![Org Chart](https://drive.usercontent.google.com/download?id=1-Inc94C7PhCdFqnAg_kWM6CPslOqfzgl&export=download)
+
+## Roles and Responsibilities
+
+**Project Manager** - Nathan Walker
+
+- Facilitate team meetings and maintain meeting notes
+- Maintain the project wiki
+- Contact team members periodically to remind them of tasks and check in on progress
+- Assign development tasks to team members
+- Fill out and submit the weekly status report
+- Report to the TA/professor
+
+**Chief Architect** - Kylie Callaway
+
+- Design the high-level modules of the app
+- Define the interfaces between modules
+- Design the flow between pages of the app
+- Maintain the current list of tasks in GitHub Projects
+
+**UI Designer** - Andrew Thibaudeau
+
+- Design the layout and style of the GUI
+- Implement the GUI in Flutter
+
+**Front-end Business Logic Developer** - Andrew Thibaudeau
+
+- Write the code that connects the GUI and database layers
+- Coordinate with the UI Designer and Database Developer
+- Work with the Chief Architect to refine interface definitions
+
+**Database Developer** - Ryan Harper
+
+- Implement the Chief Architect's database design in Supabase using SQL
+- Integrate the database into the Flutter app
+- Implement the model classes in Dart
+
+**Quality Assurance Lead** - Nathan Walker
+
+- Review pull requests or delegate reviews as needed
+- Ensure adequate unit test coverage
+
+**Library & Configuration Manager** - Kylie Callaway
+
+- Maintain the configuration and dependencies of Flutter project
+- Maintain GitHub pages and any CI/CD pipelines
+- Curate new libraries for critical functionality
 
 # Features
 
@@ -40,7 +95,4 @@ The core features listed below will be our first priority. Additional features a
 
 # Team Members and Roles
 
-Nathan Walker | *Project Manager*  
-Kylie Callaway | *Chief Architect*  
-Andrew Thibaudeau | *Developer*  
-Ryan Harper | *Developer*
+
