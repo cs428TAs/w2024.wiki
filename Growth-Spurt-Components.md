@@ -50,3 +50,13 @@ flowchart BT;
 ## Role descriptions
 
 **Project Manager:** Primary interface between the TAs and the team. Responsible for keeping track of assignments and deadlines.
+
+**Chief Architect:** Primary source of vision and design for the project. Defines project structure and interfaces to be implemented by the _Development Manager's_ team.
+
+**Development Manager:** Primarily responsible for implementation of the _Chief Architect_'s design. Reports to the _Project Manager_ about development progress and the _Chief Architect_ about potential issues with the design. Works with the _Testing Manager_ to coordinate testing of developed code.
+
+**Developer:** Receives assignments from the _Development Manager_ to implement specific features, and carries them out.
+
+**Testing Manager:** Primary responsible for the quality assurance of the final project. Ensures that the final product has complete test coverage.
+
+**Tester:** Receives assignments from the _Testing Manager_ to implement specific tests, and carries them out.
