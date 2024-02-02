@@ -19,10 +19,10 @@ Project Repository:
 # Team Members/Roles
 Cole Russon | _Chief Architect_  
 Riley Woolf | _Project Manager_  
-Daria Kukharuk |  
+Daria Kukharuk | _Developer_   
 Gage Moore | _Developer_   
 Alex Mercer | _Frontend Developer_   
-Quincy Wilcox |
+Quincy Wilcox |_Developer_   
 
 # Reports
 Weekly Report:
