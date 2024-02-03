@@ -59,6 +59,7 @@ Quoridor is a board game played with two or four players. The point of the game 
 ### Front-end Developer
 - Design and develop front-end in React
 - Coordinate with full-stack developer to create a smooth user experience
+- Create assets for game objects
 ### Back-end Developer
 - Program game logic and validate game state
 - Create endpoints for interaction between the back-end and front-end
