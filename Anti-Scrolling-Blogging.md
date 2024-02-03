@@ -12,12 +12,8 @@ The blogging aspect would be open-ended - pictures, writing, thoughts, etc. Ther
 - React/ReactQuery JavaScript Website
 - AWS Database Management
 
-# Team Resources
-Team Notes:  
-Project Repository:
-
 # Team Organization Chart
 ![image](https://drive.google.com/uc?export=view&id=1xEUsdKSaJcR5hlrtQ9wQTfPNuh-IYbSr)
 
-# Reports
-Weekly Report:
+# Status Reports
+- [02/03]()
