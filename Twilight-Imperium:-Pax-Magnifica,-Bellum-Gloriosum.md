@@ -26,6 +26,9 @@ A complete copy of the rulebook can be found [here](https://images-cdn.fantasyfl
 ![image](https://github.com/cs428TAs/w2024/assets/83244060/23d8fc48-6a4c-43eb-b132-40dc5275a6c5)
 
 ## Status Reports
+### Week of February 3rd
+![image](https://github.com/cs428TAs/w2024/assets/72108767/1013109e-ad05-4098-a701-da7cbe630a7f)
+
 
 ## Project Requirements
 
