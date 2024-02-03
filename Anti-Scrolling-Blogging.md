@@ -16,4 +16,12 @@ The blogging aspect would be open-ended - pictures, writing, thoughts, etc. Ther
 ![image](https://drive.google.com/uc?export=view&id=1xEUsdKSaJcR5hlrtQ9wQTfPNuh-IYbSr)
 
 # Status Reports
-- [02/03]()
+- [1: 02/03](https://docs.google.com/spreadsheets/d/1SPVN35iyC6VlxaII70yDo8stVjY9LVJd/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
+- [2: 02/10](https://docs.google.com/spreadsheets/d/1YW4ePGRzaC3SmXB8FByTq2LQspt5NTow/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
+- [3: 02/17](https://docs.google.com/spreadsheets/d/12N_B3a0mlolxJDN0O2_RK49emBg9RJLJ/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
+- [4: 02/24](https://docs.google.com/spreadsheets/d/1mUqoqWbHzvbGBMo5hByk6HVS095z81xG/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
+- [5: 03/02](https://docs.google.com/spreadsheets/d/1VScbSoztXOF0ZqGno1XJTqV0Fl0EwJdJ/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
+- [6: 03/09](https://docs.google.com/spreadsheets/d/1jtRPwFdl5k1WKeLCxE4ZMG2TO5XpVoRj/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
+- [7: 03/16](https://docs.google.com/spreadsheets/d/1GQWlTaEAQYeDiXvNPWY8B6JLsC_c0I7I/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
+- [8: 03/23](https://docs.google.com/spreadsheets/d/1grRx_kUfW2n93pJrRyToQCQXSyDj0IQC/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
+- [9: 03/30](https://docs.google.com/spreadsheets/d/1Yrvgb2x2DCEfjYwoZ1giIjGmMDM5PInu/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
