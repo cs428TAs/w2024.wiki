@@ -1,4 +1,4 @@
-````# Project Overview
+# Project Overview
 
 ## The Project
 The idea is to make a video game version of Quoridor so you can play with others online. This would require a server client architecture. The game logic for this should be strait forward and easy to implement. The style can be as simple or detailed as needed.
