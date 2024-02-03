@@ -46,6 +46,6 @@ Jared Devenport
 
 # Status Reports
 
-![Report 1 (2/3):](https://docs.google.com/spreadsheets/d/1woBd59Fa75jnKNue_7nqy-9bVn8BFk2N_vpf_fPVIO8/edit?usp=sharing)
+[Report 1 (2/3):](https://docs.google.com/spreadsheets/d/1woBd59Fa75jnKNue_7nqy-9bVn8BFk2N_vpf_fPVIO8/edit?usp=sharing)
 
 ![](https://lh5.googleusercontent.com/XK4z-QoxALSg17bYdhIMOibaqLfvUZprhDrfzFatphXGOfIw5R4okaHXagBh8je_Sn0bQqji5xVotkwleqNZVto=w1280)
