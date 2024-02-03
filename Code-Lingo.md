@@ -42,6 +42,6 @@ Jared Devenport
 
 # Org Chart
 
-[![org-Chart-drawio.png](https://i.postimg.cc/PxGF2Yc2/org-Chart-drawio.png)](https://postimg.cc/5H33tYfC)
+![org-Chart-drawio.png](https://i.postimg.cc/PxGF2Yc2/org-Chart-drawio.png)
 
 ![](https://lh5.googleusercontent.com/XK4z-QoxALSg17bYdhIMOibaqLfvUZprhDrfzFatphXGOfIw5R4okaHXagBh8je_Sn0bQqji5xVotkwleqNZVto=w1280)
