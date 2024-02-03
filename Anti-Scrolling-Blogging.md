@@ -17,7 +17,7 @@ Team Notes:
 Project Repository:
 
 # Team Organization Chart
-
+![image](https://drive.google.com/uc?export=view&id=1xEUsdKSaJcR5hlrtQ9wQTfPNuh-IYbSr)
 
 # Reports
 Weekly Report:
