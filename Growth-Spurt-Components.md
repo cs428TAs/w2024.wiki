@@ -22,7 +22,8 @@ In addition to implementing this cycle, our project also includes the creation o
 Our project is to implement the HarvesterGS and ShakerGS components of Growth Spurt for a subset of hint types. While what we describe here represents the core functionality of the broader project, Growth Spurt contains significant extended functionality that we have not addressed here and which falls out of the realistic scope of a semester-long project.
 
 # Status Reports
- * [4 Feb 24](https://github.com/cs428TAs/w2024/files/14154503/CS428.Weekly.Status.Report.xlsx)
+ * [Status 4 Feb 24.xlsx](https://github.com/cs428TAs/w2024/files/14154512/Status.4.Feb.24.xlsx)
+
 
 # Diagram
 
