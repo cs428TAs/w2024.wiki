@@ -44,3 +44,25 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Store user data
 - Game logic and rules
 
+# Org Chart
+
+# Roles
+### Project Manager
+- Oversee project and milestones to keep the project on track
+- Manage communication between frontend, backend, and systems engineers
+### Chief Architect
+- Design the interaction between all parts of the system
+- Communicate with engineers and project manager
+### Systems Manager
+- Maintain server and database if applicable
+- Manage dependencies and configure project environment and version control
+### Front-end Developer
+- Design and develop front-end in React
+- Coordinate with full-stack developer to create a smooth user experience
+### Back-end Developer
+- Program game logic and validate game state
+- Create endpoints for interaction between the back-end and front-end
+- Work with full-stack developer to create websockets
+### Full-stack Developer
+- Oversee the interaction between the front-end and back-end
+- Work with both front-end and back-end developers on websockets and express services
