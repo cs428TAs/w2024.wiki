@@ -45,7 +45,7 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Game logic and rules
 
 # Org Chart
-
+![](https://github.com/ethanmchls/cs428-quoridor/blob/main/Org%20Chart.png)
 
 # Roles
 ### Project Manager
