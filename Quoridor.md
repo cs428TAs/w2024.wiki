@@ -45,6 +45,7 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Game logic and rules
 
 # Org Chart
+<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embedded/5a33666f-c084-4e66-bc55-e09ab576e8f4" id="5dB__AyZPboR"></iframe></div>
 
 # Roles
 ### Project Manager
