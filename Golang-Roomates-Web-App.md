@@ -1,3 +1,6 @@
+# Status Reports
+[Status Report 02/03/2024](https://docs.google.com/spreadsheets/d/1K0HqpxFGkkSxFdoNg7yJNRbAbZUcjzFJ/edit?usp=sharing&ouid=118092181397716014894&rtpof=true&sd=true)
+
 # Roles Document and Org. Chart
 See other wiki [here](https://github.com/xanjohns/roomies/wiki/Roles)
 
