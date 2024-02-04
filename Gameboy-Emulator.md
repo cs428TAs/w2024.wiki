@@ -17,3 +17,6 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
 - Jackson Peterson
 - Tyson Peterson
 - Henry Young
+
+# Status Reports
+- [2/4/2024] (https://docs.google.com/spreadsheets/d/1pfL5aVSNUKaDd8IJdT6dm5K96fTH2xhm/edit?usp=share_link&ouid=113459040248689261347&rtpof=true&sd=true)
