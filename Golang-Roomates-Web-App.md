@@ -18,4 +18,9 @@ This will be a web app that can be used for by roommates when they move in toget
  - Landon Fackrell
  - Spencer Jorgenson
 
+# Deliverables
+## Status Reports
+[Jan 29 to Feb 2.xlsx](https://github.com/cs428TAs/w2024/files/14154767/Jan.29.to.Feb.2.xlsx)
+
+
 
