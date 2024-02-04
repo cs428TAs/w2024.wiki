@@ -11,12 +11,39 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
 - [gbdev Wiki](https://gbdev.io/)
 
 # Project Team Members:
-- Darien Campbell
-- Keiffer da Silva
-- Andrew Peterson
-- Jackson Peterson
-- Tyson Peterson
-- Henry Young
+-Project Manager: Tyson Peterson
+    -Submit Weekly Status Report
+    -Monitor deliverable progress
+    -Organize and lead weekly team meetings
+    -Discuss project standing with chief architect
+    -Make everyone on my team feel like a winner
+
+-Chief Architect: Darien Campbell
+    -Design UML Diagrams
+    -Work on and monitor different parts of the codebase
+    -Communicate between team members to ensure a common understanding of the architecture
+
+-Researcher: Andrew Peterson
+    -Research parts of the GB architecture with less documentation
+    -Prepare resources to implement difficult architecture with existing architecture (e.g. sound)
+    -Report findings to chief architect
+
+-Secretary: Henry Young
+    -Take notes for meetings
+    -Review minutes at the start of meetings
+    -Write up code documentation
+    -Assist Researcher with research topics
+
+-QA Engineer: Jackson Peterson
+    -Play video games
+    -Write unit tests
+    -Meet with PM and CA to report bugs 
+
+-Engineer: Keiffer Da Silva
+    -Work to implement the vision of the chief architect
+    -Fix any bugs reported by the QA Engineer
+    -Help to interface between different parts of the project
+
 
 # Status Reports
 - [2/3/2024](https://docs.google.com/spreadsheets/d/1pfL5aVSNUKaDd8IJdT6dm5K96fTH2xhm/edit?usp=share_link&ouid=113459040248689261347&rtpof=true&sd=true)
