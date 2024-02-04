@@ -23,3 +23,5 @@ This project can be scaled up or down depending on the time we have available. W
 
 [Status Reports on Google Drive](https://drive.google.com/drive/folders/1lTBZ38blnMJ09oQ2fbc0D-Uu3wEW-lAr)
 
+[Roles and Responsibilities on Google Drive](https://docs.google.com/document/d/1cMkdPtkBeUuYoTMKXp1FvLn1pIzrieNuC4V7kGe5g8w/edit#heading=h.ammphljacgo6)
+
