@@ -45,3 +45,10 @@ Front-End Lead: Lead the front-end development team in designing and implementin
 
 Bridge Developer: Bridge the gap between front-end and back-end. Help with integration between the two.
 
+***
+
+# Deliverables
+
+## Weekly Status Report
+
+[Weekly Status Report - 2/3/2024](https://docs.google.com/spreadsheets/d/1Po5c2j6Dh_j63X6O7mwGS__PS2PR-eUUdCi1zTTWNkk/edit?usp=sharing)
