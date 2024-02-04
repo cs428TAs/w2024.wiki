@@ -38,10 +38,13 @@ Notifications
 - trello board
 </details>
 
-
-
+## Status Reports
+[Status Report 2/3/2024](https://docs.google.com/spreadsheets/d/1-p3SQTt4Sn89Iqk0GZdRx_zznXwzaKBbUZ_kRlWxi7s/edit?usp=sharing)
 
 ## Organization Chart 
+
+<details close>
+<summary> Org Chart and Role Descriptions </summary>
 
 ![Minimalist Colorful Organizational Structure List Graph](https://github.com/cs428TAs/w2024/assets/99697554/7dc2f8e4-e4f4-4954-9c71-ba16551e2f2e)
 
@@ -70,9 +73,8 @@ Front End: Jacob Brown and Tyler Pearson
 Back End: Weston Smith and Zach Driskill
  - Responsible for the implementation of a web server to populate our mobile front end with data
  - Communicate with Chief Architect to create correct API's for front end
+</details>
 
-## Status Reports
-[Status Report 1 2/3/2024](https://docs.google.com/spreadsheets/d/1-p3SQTt4Sn89Iqk0GZdRx_zznXwzaKBbUZ_kRlWxi7s/edit?usp=sharing)
 
 ## Project Requirements
 due Feb 11
