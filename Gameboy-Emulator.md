@@ -12,11 +12,11 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
 
 # Project Team Members:
 -Project Manager: Tyson Peterson
-  +Submit Weekly Status Report
-  +Monitor deliverable progress
-  +Organize and lead weekly team meetings
-  +Discuss project standing with chief architect
-  +Make everyone on my team feel like a winner
+   -Submit Weekly Status Report
+   -Monitor deliverable progress
+   -Organize and lead weekly team meetings
+   -Discuss project standing with chief architect
+   -Make everyone on my team feel like a winner
 
 -Chief Architect: Darien Campbell
   +Design UML Diagrams
