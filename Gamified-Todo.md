@@ -72,7 +72,7 @@ Back End: Weston Smith and Zach Driskill
  - Communicate with Chief Architect to create correct API's for front end
 
 ## Status Reports
-due every week
+[Status Report 1 2/3/2024](https://docs.google.com/spreadsheets/d/1-p3SQTt4Sn89Iqk0GZdRx_zznXwzaKBbUZ_kRlWxi7s/edit?usp=sharing)
 
 ## Project Requirements
 due Feb 11
