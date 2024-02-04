@@ -20,3 +20,6 @@ The solution to these issues is to create an online tool where a narrator manage
 This project can be scaled up or down depending on the time we have available. We will start by constructing a bare-bones version of the game with basic narrator and player functionalities and where there are only two factions. We will begin incrementally adding in more features once this small version of the game is up and running without bugs.
 
 [Org_Chart.pdf](https://github.com/cs428TAs/w2024/files/14152264/Org_Chart.pdf)
+
+[Status Reports on Google Drive](https://drive.google.com/drive/folders/1lTBZ38blnMJ09oQ2fbc0D-Uu3wEW-lAr)
+
