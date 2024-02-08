@@ -24,6 +24,32 @@ Our project is to implement the HarvesterGS and ShakerGS components of Growth Sp
 # Status Reports
  * [Status 4 Feb 24.xlsx](https://github.com/cs428TAs/w2024/files/14154512/Status.4.Feb.24.xlsx)
 
+# Requirements
+
+## Milestones
+
+### Milestone 1 - Prototype
+
+Running version of Harvester with no implemented functionality, with the goal of having "at every stage in the process, a working system" (MMM, Ch. 16). It simply takes in a hint from an S3 bucket, and outputs the same hint to a different bucket.
+
+### Milestone 2 - Find hints
+
+Harvester is now able to take in a hint, identify the people listed on the hint, identify the record hints associated with those people, and retrieve those hints. It is still going from one S3 bucket to another. In theory we can use existing lab tools to do this, but one major known unknown is the reliability of these tools.
+
+### Milestone 3 - Other Components
+
+Update Harvester's inputs and outputs—instead of S3 buckets, Harvester gets its hints from another module called Shaker, who gets them from one called Serializer. Serializer is being built by another team, but we will need to build a stubbed-out prototype for Shaker (similar to M1 for Harvester) and then hook it up to Serializer and Harvester. Connecting the entire cycle (from Harvester back to Serializer) is a new, single S3 bucket.
+
+## What we are not building
+
+- The full functionality for Shaker will need to be built, but not during this semester.
+- Eventually the system will need to handle many types of hints. For now, it will only handle record attachment hints.
+
+## Identify hard problems
+
+- Retrieving person information from a record and record information from a person
+- Integrating different components created by different teams in the lab
+- Relying on the functionality of Serializer, which is out of the control of our team and is being developed in parallel.
 
 # Diagram
 
