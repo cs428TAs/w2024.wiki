@@ -116,26 +116,26 @@ Viewable UI
 
 
 ### Back end
-Create and store new items in database (SQLite)
-All objects
-Task
-Player
-User
+- Create and store new items in database (SQLite)
+All objects:
+- Task
+- Player
+- User
 Spending points in game
 
 ## WIP Demo
-All types of tasks and their features are functional
-Notifications for daily planning
-Basic leveling up for game
-Single level in game
+- All types of tasks and their features are functional
+- Notifications for daily planning
+- Basic leveling up for game
+- Single level in game
 
 ## Final Demo
 Full game functionality
 
 
 ## Not adding:
-	-Friends
-	-Subtasks
+- Friends
+- Subtasks
 
 
 </details>
