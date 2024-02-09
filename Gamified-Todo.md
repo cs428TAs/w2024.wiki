@@ -116,7 +116,7 @@ Viewable UI
 
 
 ### Back end
-- Create and store new items in database (SQLite)
+- Create and store new items in database (SQLite)\n
 All objects:
 - Task
 - Player
