@@ -38,7 +38,7 @@ Harvester is now able to take in a hint, identify the people listed on the hint,
 
 ### Milestone 3 - Other Components
 
-Update Harvester's inputs and outputs—instead of S3 buckets, Harvester gets its hints from another module called Shaker, who gets them from one called Serializer. Serializer is being built by another team, but we will need to build a stubbed-out prototype for Shaker (similar to M1 for Harvester) and then hook it up to Serializer and Harvester. Connecting the entire cycle (from Harvester back to Serializer) is a new, single S3 bucket.
+Integrate Harvester's inputs and outputs—the input bucket gets populated by another module called Shaker, which gets them from one called Serializer. Serializer is being built by another team, but we will need to build a stubbed-out prototype for Shaker (similar to M1 for Harvester) and then hook it up to Serializer and Harvester. Finally, Harvester outputs hints into an S3 bucket to be processed by other projects. Once those hints are complete, they will be fed back to Serializer
 
 ## What we are not building
 
