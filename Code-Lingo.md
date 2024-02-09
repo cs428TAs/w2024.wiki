@@ -44,6 +44,10 @@ Jared Devenport
 
 ![org-Chart-drawio.png](https://i.postimg.cc/PxGF2Yc2/org-Chart-drawio.png)
 
+# Requirements Document
+
+[Project Requirements](https://docs.google.com/document/d/1xtpnHpjTOvTG5oGxc64b6xR2EGtBmKcjrTnipeEYgNU/edit?usp=sharing)
+
 # Status Reports
 
 - [Report 1 (2/3)](https://docs.google.com/spreadsheets/d/1woBd59Fa75jnKNue_7nqy-9bVn8BFk2N_vpf_fPVIO8/edit?usp=sharing)
