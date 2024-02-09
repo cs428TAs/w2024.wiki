@@ -77,7 +77,68 @@ Back End: Weston Smith and Zach Driskill
 
 
 ## Project Requirements
-due Feb 11
+<details close>
+
+## Basic Features
+User account
+- login and credentials
+- that keeps track of habits and todos  stored in a database
+
+Notifications
+- daily planning
+
+Add new habit
+-name
+-due date
+-reoccurring
+
+
+Reward System
+- Complete a task and get a reward
+- difficulty level (attached to amount of points you get)
+- Betting system
+
+
+Game Both:
+- Create Game save Object
+
+
+Game (Adventure)
+- Get loot and items from points
+- Adventuring gets you XP
+- You need both to progress
+
+## Prototype
+- Login page with working user
+
+### Front end
+Viewable UI
+
+
+### Back end
+Create and store new items in database (SQLite)
+All objects
+Task
+Player
+User
+Spending points in game
+
+## WIP Demo
+All types of tasks and their features are functional
+Notifications for daily planning
+Basic leveling up for game
+Single level in game
+
+## Final Demo
+Full game functionality
+
+
+## Not adding:
+	-Friends
+	-Subtasks
+
+
+</details>
 
 ## Pert & Gantt Charts
 due Feb 18
