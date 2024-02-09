@@ -82,7 +82,7 @@ Back End: Weston Smith and Zach Driskill
 ## Basic Features
 User account
 - login and credentials
-- that keeps track of habits and todos  stored in a database
+- that keeps track of habits and todos stored in a database
 
 Notifications
 - daily planning
@@ -109,29 +109,31 @@ Game (Adventure)
 - You need both to progress
 
 ## Prototype
-- Login page with working user
 
 ### Front end
-Viewable UI
-
+- Viewable UI
+- Login page with working user
 
 ### Back end
-- Create and store new items in database (SQLite)\n
+- Authorization and authentication of user
+- Create and store new items in database (SQLite)
+
 All objects:
-- Task
-- Player
-- User
-Spending points in game
+- Task: task name, difficulty, due date, recoccuring, create, update, delete
+- Player: character name, level, points
+- User: username, password, userID
+
+- Spending points in game
 
 ## WIP Demo
 - All types of tasks and their features are functional
-- Notifications for daily planning
+- Notifications for daily planning, due dates, recoccuring tasks
 - Basic leveling up for game
 - Single level in game
 
 ## Final Demo
 Full game functionality
-
+Finished ui
 
 ## Not adding:
 - Friends
