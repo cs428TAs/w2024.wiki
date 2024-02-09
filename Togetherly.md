@@ -9,6 +9,12 @@ The idea of this project is to create an app for parents to manage schedules, ch
 
 </details>
 
+
+# Requirements
+
+See [this Google Doc](https://docs.google.com/document/d/1ohHp3yJdaSCTz_mtaSaosNmd9tqkvOUrg58utH8N4oI/edit?usp=sharing) for details regarding our project's planned requirements.
+
+
 # Weekly Status Reports
 
 Each week's status report will run from the start of the previous Friday to the end of Thursday that week. A link to the most recent status report can be found below, with previous weeks available in the collapsible section beneath it.
@@ -79,25 +85,6 @@ Ryan Harper | *Database Developer*
 - Maintain the configuration and dependencies of Flutter project
 - Maintain GitHub pages and any CI/CD pipelines
 - Curate new libraries for critical functionality
-
-# Features
-
-The core features listed below will be our first priority. Additional features are also listed as possible paths for future growth and expansion.
-
-## Core Features
-
-* Create and manage family groups
-* Add family members as parents or children
-* Chore management
-* Reward system
-    * Children earn points for completing tasks
-    * Children can spend points on prizes defined by parents
-
-## Potential Future Features
-
-* Family calendar (integration with Google Calendar)
-* Meal planning
-* Parental controls
 
 
 # Key Technologies
