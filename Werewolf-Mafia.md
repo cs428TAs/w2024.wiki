@@ -25,3 +25,5 @@ This project can be scaled up or down depending on the time we have available. W
 
 [Roles and Responsibilities on Google Drive](https://docs.google.com/document/d/1cMkdPtkBeUuYoTMKXp1FvLn1pIzrieNuC4V7kGe5g8w/edit#heading=h.ammphljacgo6)
 
+[Requirements on Google Drive](https://docs.google.com/document/d/1H0j7VrzWhlCLobVSC7wBI5eqzpAZDfGrxLiAsaX77Wc/edit?usp=drive_link)
+
