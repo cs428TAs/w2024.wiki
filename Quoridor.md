@@ -72,9 +72,23 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Oversee the interaction between the front-end and back-end
 - Work with both front-end and back-end developers on websockets and express services
 
-#Demo Plans
+#Requirements
 - Demo 1: 
-- Demo 1: 
+  - Websockets set up
+  - 2 player lobby
+  - Lobby view that shows current online players, shows how many you are waiting for to start game
+  - When a user connects, they are sent to a lobby selection screen
+- Demo 2: 
+  - Game logic for 2 player
+  - Game view and assets
+  - Highlight available moves: for pawns and wall placement
+  - Have images showing how many walls each player has left
+- Final Demo: 
+  - Game logic for 4 players
+  - Lobby for 4 players
+  - If someone disconnects, send everyone back to the lobby and display message
+- What we're leaving out
+  - User authentication and stats
 
 # Status Reports
 [Week 1](https://docs.google.com/spreadsheets/d/1MWsenjQA9Igda3y_-f-m2jrq5vPjbKB7CqPwPxnR0zc/edit?usp=sharing)
