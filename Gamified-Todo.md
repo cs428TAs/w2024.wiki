@@ -39,8 +39,8 @@ Notifications
 </details>
 
 ## Status Reports
-[Status Report 2/3/2024](https://docs.google.com/spreadsheets/d/1-p3SQTt4Sn89Iqk0GZdRx_zznXwzaKBbUZ_kRlWxi7s/edit?usp=sharing)
-[Status Report 2/10/2024](https://docs.google.com/spreadsheets/d/10rgGhGMILRl05apIf_nzjuPP0d4UYXlzwwCD1psq5sE/edit?usp=sharing)
+- [Status Report 2/3/2024](https://docs.google.com/spreadsheets/d/1-p3SQTt4Sn89Iqk0GZdRx_zznXwzaKBbUZ_kRlWxi7s/edit?usp=sharing)
+- [Status Report 2/10/2024](https://docs.google.com/spreadsheets/d/10rgGhGMILRl05apIf_nzjuPP0d4UYXlzwwCD1psq5sE/edit?usp=sharing)
 
 ## Organization Chart 
 
