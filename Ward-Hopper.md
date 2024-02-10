@@ -13,7 +13,9 @@ Ward Hopper is an application similar to Rate My Professor, but it's for rating 
 1.  **User Reviews and Ratings:** This feature allows the users to rate and also leave their personal experiences, covering various aspects of their ward community, activities and atmosphere. 
 1.  **Ward Browsing Feature:** This feature allows users to browse through the reviews and ratings for those members who are seeking for a change of ward.
 
-## Key Technologies
+## Project Requirements
+
+[Project Requirements](https://drive.google.com/drive/u/1/folders/1GxeAPt-2aPpA-0St2A1ihmw_cNaoBTIO)
 
 ## Architecture and Design
 
