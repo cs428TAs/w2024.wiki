@@ -72,5 +72,9 @@ Quoridor is a board game played with two or four players. The point of the game 
 - Oversee the interaction between the front-end and back-end
 - Work with both front-end and back-end developers on websockets and express services
 
+#Demo Plans
+- Demo 1: 
+- Demo 1: 
+
 # Status Reports
 [Week 1](https://docs.google.com/spreadsheets/d/1MWsenjQA9Igda3y_-f-m2jrq5vPjbKB7CqPwPxnR0zc/edit?usp=sharing)
