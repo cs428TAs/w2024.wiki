@@ -143,15 +143,15 @@ Finished ui
 </details>
 
 ## Pert & Gantt Charts
+due Feb 17
+
+## Architecture and Design
 <details close>
 <summary>Preliminary Architecture</summary>
 
 ![prelim architecture](https://github.com/cs428TAs/w2024/assets/99697554/b7fa0b82-373c-4c32-b1cb-a8949457437b)
 
 </details>
-
-## Architecture and Design
-due Feb 25
 
 ## SQA (Test Plan)
 due Mar 3
