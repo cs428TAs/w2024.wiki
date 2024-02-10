@@ -32,6 +32,8 @@ A complete copy of the rulebook can be found [here](https://images-cdn.fantasyfl
 
 ## Project Requirements
 
+[Requirements.pdf](https://github.com/cs428TAs/w2024/files/14230313/Requirements.pdf)
+
 ## Pert and Gantt Charts
 
 ## Architecture
