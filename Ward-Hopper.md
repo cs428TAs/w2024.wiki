@@ -15,7 +15,7 @@ Ward Hopper is an application similar to Rate My Professor, but it's for rating 
 
 ## Project Requirements
 
-[Project Requirements](https://drive.google.com/drive/u/1/folders/1GxeAPt-2aPpA-0St2A1ihmw_cNaoBTIO)
+[Project Requirements](https://docs.google.com/document/d/1wnsCX3dGJN_-y2C8qugfe-1skbkiESD_Ag6tZWXjlkc/)
 
 ## Architecture and Design
 
