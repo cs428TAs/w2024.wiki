@@ -50,8 +50,8 @@ This list is a vision of the application's potential. In no way does this mean t
 [Requirements.pdf](https://github.com/cs428TAs/w2024/files/14231394/Requirements.pdf)
 
 # Status Reports
-[2-3-2024.xlsx](https://github.com/cs428TAs/w2024/files/14154523/HomeChef_report_2-3-2024.xlsx)
-[2-10-2024.xlsx](https://github.com/cs428TAs/w2024/files/14231392/HomeChef_report_2-10-2024.xlsx)
+* [2-3-2024.xlsx](https://github.com/cs428TAs/w2024/files/14154523/HomeChef_report_2-3-2024.xlsx)
+* [2-10-2024.xlsx](https://github.com/cs428TAs/w2024/files/14231392/HomeChef_report_2-10-2024.xlsx)
 
 
 
