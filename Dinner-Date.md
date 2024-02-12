@@ -23,6 +23,10 @@ A picture of a restaurant slides onto your screen.
 
 ***
 
+# GitHub
+
+[Dinner Date](https://github.com/Hcran18/Dinner-Date)
+
 # Team Members:
 - Hunter Crandall
 - Arvi Haxhillari
