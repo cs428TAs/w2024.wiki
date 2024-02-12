@@ -13,7 +13,7 @@ The blogging aspect would be open-ended - pictures, writing, thoughts, etc. Ther
 - AWS Database Management
 
 # Team Organization Chart
-![image](https://drive.google.com/uc?export=view&id=1xEUsdKSaJcR5hlrtQ9wQTfPNuh-IYbSr)
+![image](https://drive.google.com/thumbnail?id=1xEUsdKSaJcR5hlrtQ9wQTfPNuh-IYbSr&sz=w1000)
 
 # Deliverables
 - [Requirements Doc](https://docs.google.com/document/d/1VqFSK1OssOP95FQNS_7uxAyubML-rMSR_iVopM7GthU/edit?usp=sharing)
