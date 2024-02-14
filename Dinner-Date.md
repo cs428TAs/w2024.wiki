@@ -62,3 +62,7 @@ Bridge Developer: Bridge the gap between front-end and back-end. Help with integ
 ## Requirments
 
 [Requirement Doc](https://docs.google.com/document/d/148PAJw-ZfCjTQPb_k-zQY116A3H_z_C7WwztosmygkI/edit?usp=sharing)
+
+## PERT Chart
+
+![](https://media.discordapp.net/attachments/1199123281450635375/1207146438581297152/PERT_Chart.jpg?ex=65de95ba&is=65cc20ba&hm=0b1140ece988e32802d34997603c290b05e2c1140968bd4b1b53affb13dc94c6&=&format=webp&width=2880&height=1255)
