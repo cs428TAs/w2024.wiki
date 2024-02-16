@@ -25,6 +25,9 @@ Ward Hopper is an application similar to Rate My Professor, but it's for rating 
 ## PERT Chart
 [PERT Chart](https://docs.google.com/presentation/d/1z5OOhetoQFLmY2DPxTWIyL8HwY8svVGuWbe8_mg59gg/edit#slide=id.g269562710a2_0_0)
 
+## GANTT Chart
+[GANTT Chart](https://drive.google.com/file/d/1itgGPn8qL4dHfBzxsJuH9vp_nVAgkK9I/view?usp=drive_link)
+
 ## Organization Chart
 
 ![Org Chart](https://drive.google.com/uc?export=view&id=1MlKyydN6H57Xmrq3TPWYkemV2ctBjbJC)
