@@ -22,6 +22,9 @@ Ward Hopper is an application similar to Rate My Professor, but it's for rating 
 
 ## Architecture and Design
 
+## PERT Chart
+[PERT Chart](https://docs.google.com/presentation/d/1z5OOhetoQFLmY2DPxTWIyL8HwY8svVGuWbe8_mg59gg/edit#slide=id.g269562710a2_0_0)
+
 ## Organization Chart
 
 ![Org Chart](https://drive.google.com/uc?export=view&id=1MlKyydN6H57Xmrq3TPWYkemV2ctBjbJC)
