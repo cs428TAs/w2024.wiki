@@ -17,7 +17,7 @@ See [this Google Doc](https://docs.google.com/document/d/1ohHp3yJdaSCTz_mtaSaosN
 
 # Gantt and PERT Charts
 
-*[Gantt Chart (latest snapshot)](https://app.instagantt.com/shared/s/1206626174587804/latest)*
+* [Gantt Chart (latest snapshot)](https://app.instagantt.com/shared/s/1206626174587804/latest)
 
 
 # Weekly Status Reports
