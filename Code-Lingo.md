@@ -51,6 +51,7 @@ Jared Devenport
 # PERT and Gantt Charts
 
 [PERT Chart](https://drive.google.com/file/d/13wLnjO_udlCJV0oJeTf2ZIBB8qGVd24i/view?usp=sharing)
+
 [Gantt Chart](https://docs.google.com/spreadsheets/d/14ntbXEh2jSyhhD1Kbrvk0RueevxOWT5R/edit?usp=sharing&ouid=107702253236933701707&rtpof=true&sd=true)
 
 # Status Reports
