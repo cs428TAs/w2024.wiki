@@ -25,6 +25,23 @@ Our project is to implement the HarvesterGS and ShakerGS components of Growth Sp
  * [Status 4 Feb 24.xlsx](https://github.com/cs428TAs/w2024/files/14154512/Status.4.Feb.24.xlsx)
  * [Status 10 Feb 24.xlsx](https://github.com/cs428TAs/w2024/files/14229972/Status.10.Feb.24.xlsx)
 
+# PERT and GANTT
+
+## PERT
+![image](https://github.com/cs428TAs/w2024/assets/13542612/67249324-a9ab-49d2-80f4-bae5ad6baac1)
+
+## Gantt
+```mermaid
+gantt
+    dateFormat  YYYY-MM-DD
+    title       Growth Spurt Components Gantt Chart
+    excludes    weekends
+
+    section A section
+    Completed task            :Repo Setup,    des1, 2024-01-29,2024-01-30
+    Active task               :active,  des2, 2024-02-09, 3d
+```
+
 # Requirements
 
 ## Milestones
