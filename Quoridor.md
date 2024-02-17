@@ -98,3 +98,5 @@ Quoridor is a board game played with two or four players. The point of the game 
 [Week 1](https://docs.google.com/spreadsheets/d/1MWsenjQA9Igda3y_-f-m2jrq5vPjbKB7CqPwPxnR0zc/edit?usp=sharing)
 
 [Week 2](https://docs.google.com/spreadsheets/d/1ws7_UUOr9QVPay7vNuG3Kibilx7lFZsjl0W9UR5pVS0/edit?usp=sharing)
+
+[Week 3](https://docs.google.com/spreadsheets/d/1ws7_UUOr9QVPay7vNuG3Kibilx7lFZsjl0W9UR5pVS0/edit?usp=sharing)
