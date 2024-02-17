@@ -108,4 +108,4 @@ Ryan Harper | *Database Developer*
 
 * [Team Meeting Notes](https://drive.google.com/drive/folders/1csmw0Z74vGDFJxcxIrFRjFqyae1fqSnZ?usp=sharing)
 * [Repository](https://github.com/Delta-Apps-LLC/togetherly)
-* [Task Board](https://github.com/orgs/Delta-Apps-LLC/projects/4)
+* [Task Board](https://app.asana.com/0/1206626174587804/1206626174587804)
