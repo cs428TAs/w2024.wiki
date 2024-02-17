@@ -49,7 +49,10 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
 # Status Reports
 - [2/3/2024](https://docs.google.com/spreadsheets/d/1pfL5aVSNUKaDd8IJdT6dm5K96fTH2xhm/edit?usp=share_link&ouid=113459040248689261347&rtpof=true&sd=true)
 - [2/10/2024](https://docs.google.com/spreadsheets/d/1cEiEsaxbW8UeV5sVPhwUXOtKl5yWwWWG/edit?usp=share_link&ouid=113459040248689261347&rtpof=true&sd=true)
+- [2/17/2024](https://docs.google.com/spreadsheets/d/1q3H1DrInE9XJz24jUQ3KxfksYOSLUhns/edit?usp=sharing&ouid=113459040248689261347&rtpof=true&sd=true)
 
 # Deliverables
 - [Org Chart]()
 - [Requirements](https://docs.google.com/document/d/1WSMl647SCS4Dy50kNeglKqBYJMVxjykfGRvlpCP52bU/edit?usp=share_link)
+- [PERT Chart](https://drive.google.com/file/d/1vbo_mlObGIMHqNUVRxuN4a5sUGPmA9n2/view?usp=share_link)
+- [Gantt Chart]()
