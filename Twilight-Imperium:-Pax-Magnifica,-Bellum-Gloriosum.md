@@ -36,6 +36,7 @@ A complete copy of the rulebook can be found [here](https://images-cdn.fantasyfl
 
 ## Pert and Gantt Charts
 [PERT Chart.pdf](https://github.com/cs428TAs/w2024/files/14317093/PERT.Chart.pdf)
+[Gantt_Chart.xlsx](https://github.com/cs428TAs/w2024/files/14319903/Gantt_Chart.xlsx)
 
 ## Architecture
 
