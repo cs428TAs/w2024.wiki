@@ -15,6 +15,11 @@ The idea of this project is to create an app for parents to manage schedules, ch
 See [this Google Doc](https://docs.google.com/document/d/1ohHp3yJdaSCTz_mtaSaosNmd9tqkvOUrg58utH8N4oI/edit?usp=sharing) for details regarding our project's planned requirements.
 
 
+# Gantt and PERT Charts
+
+*[Gantt Chart (latest snapshot)](https://app.instagantt.com/shared/s/1206626174587804/latest)*
+
+
 # Weekly Status Reports
 
 Each week's status report will run from the start of the previous Friday to the end of Thursday that week. A link to the most recent status report can be found below, with previous weeks available in the collapsible section beneath it.
