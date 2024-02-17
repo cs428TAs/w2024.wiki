@@ -91,8 +91,8 @@ Quoridor is a board game played with two or four players. The point of the game 
   - User authentication and stats
 
 # PERT and Gantt Charts
-[PERT](https://drive.google.com/file/d/1aZKjXZ8KnGj3N1QaUnvEUQq0W-1A1DXG/view?usp=sharing)
-[Gantt](https://docs.google.com/spreadsheets/d/1xaZPAdBGd9-kQq-9bzp5hm7zNcxcEO64OwgTAATbolY/edit?usp=sharing)
+- [PERT](https://drive.google.com/file/d/1aZKjXZ8KnGj3N1QaUnvEUQq0W-1A1DXG/view?usp=sharing)
+- [Gantt](https://docs.google.com/spreadsheets/d/1xaZPAdBGd9-kQq-9bzp5hm7zNcxcEO64OwgTAATbolY/edit?usp=sharing)
 
 # Status Reports
 [Week 1](https://docs.google.com/spreadsheets/d/1MWsenjQA9Igda3y_-f-m2jrq5vPjbKB7CqPwPxnR0zc/edit?usp=sharing)
