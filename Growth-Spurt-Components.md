@@ -35,44 +35,27 @@ Our project is to implement the HarvesterGS and ShakerGS components of Growth Sp
 gantt
     dateFormat  YYYY-MM-DD
     title       Growth Spurt Components Gantt Chart
-    excludes    weekends
+    %% excludes    weekends
 
     section A section
-    Completed task            :Repo Setup,    des1, 2024-01-29,2024-01-30
-    Active task               :active,  des2, 2024-02-09, 3d
-```
+    Repo Setup  :done,  2024-01-29,2024-01-30
+    Terraform    :done,  2024-01-30,2024-02-12
+    Build Lambdas  :active,  2024-02-09, 2024-02-16
+    Setup ECS  :active,  2024-02-09, 2024-02-16
+    Integrate into Milestone 1  :active, 2024-02-16, 2024-03-05
+    Milestone 1  :milestone, 2024-03-05,  0d
 
-```mermaid
-gantt
-    dateFormat  YYYY-MM-DD
-    title       Adding GANTT diagram functionality to mermaid
-    excludes    weekends
-    %% (`excludes` accepts specific dates in YYYY-MM-DD format, days of the week ("sunday") or "weekends", but not the word "weekdays".)
+    Find PIDs  :2024-03-05, 2024-03-21
+    Find ARKs  :2024-03-05, 2024-03-21
+    Set up FamilySearch in CI/CD  :active, 2024-02-15, 2024-03-15
+    Integrate into Milestone 2  :2024-03-21, 2024-03-25
+    Milestone 2  :milestone, 2024-03-25,  0d
 
-    section A section
-    Completed task            :done,    des1, 2014-01-06,2014-01-08
-    Active task               :active,  des2, 2014-01-09, 3d
-    Future task               :         des3, after des2, 5d
-    Future task2              :         des4, after des3, 5d
-
-    section Critical tasks
-    Completed task in the critical line :crit, done, 2014-01-06,24h
-    Implement parser and jison          :crit, done, after des1, 2d
-    Create tests for parser             :crit, active, 3d
-    Future task in critical line        :crit, 5d
-    Create tests for renderer           :2d
-    Add to mermaid                      :1d
-    Functionality added                 :milestone, 2014-01-25, 0d
-
-    section Documentation
-    Describe gantt syntax               :active, a1, after des1, 3d
-    Add gantt diagram to demo page      :after a1  , 20h
-    Add another diagram to demo page    :doc1, after a1  , 48h
-
-    section Last section
-    Describe gantt syntax               :after doc1, 3d
-    Add gantt diagram to demo page      :20h
-    Add another diagram to demo page    :48h
+    Serializer Uploader  :2024-03-25, 2024-04-05
+    Connect Serializer  :2024-03-25, 2024-04-05
+    ShakerGS prototype  :2024-03-25, 2024-04-05
+    Integrate into Milestone 3  :2024-04-05, 2024-04-15
+    Milestone 3  :milestone, 2024-04-15,  0d
 ```
 
 # Requirements
