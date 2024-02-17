@@ -37,7 +37,7 @@ gantt
     title       Growth Spurt Components Gantt Chart
     %% excludes    weekends
 
-    section A section
+    section Milestone 1
     Repo Setup  :done,  2024-01-29,2024-01-30
     Terraform    :done,  2024-01-30,2024-02-12
     Build Lambdas  :active,  2024-02-09, 2024-02-16
@@ -45,12 +45,14 @@ gantt
     Integrate into Milestone 1  :active, 2024-02-16, 2024-03-05
     Milestone 1  :milestone, 2024-03-05,  0d
 
+    section Milestone 2
+    Set up FamilySearch in CI/CD  :active, 2024-02-15, 2024-03-15
     Find PIDs  :2024-03-05, 2024-03-21
     Find ARKs  :2024-03-05, 2024-03-21
-    Set up FamilySearch in CI/CD  :active, 2024-02-15, 2024-03-15
     Integrate into Milestone 2  :2024-03-21, 2024-03-25
     Milestone 2  :milestone, 2024-03-25,  0d
 
+    section Milestone 3
     Serializer Uploader  :2024-03-25, 2024-04-05
     Connect Serializer  :2024-03-25, 2024-04-05
     ShakerGS prototype  :2024-03-25, 2024-04-05
