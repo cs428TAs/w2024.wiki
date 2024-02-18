@@ -24,7 +24,10 @@ This will be a web app that can be used for by roommates when they move in toget
 # Deliverables
 ## Status Reports
 [Jan 29 to Feb 2.xlsx](https://github.com/cs428TAs/w2024/files/14154767/Jan.29.to.Feb.2.xlsx)
+
 [Feb 5 to Feb 10](https://docs.google.com/spreadsheets/d/17BKMhUAYR4bVxLj2BhWF3jlLfooGiDnk/edit?usp=drive_link&ouid=114197089532566436556&rtpof=true&sd=true)
+
+[Feb 11 to Feb 17](https://docs.google.com/spreadsheets/d/1a0kDtOXoj0547OX8vOh7kF_pqegkq36I/edit?usp=sharing&ouid=118092181397716014894&rtpof=true&sd=true)
 
 ## Project Requirements
 See other wiki [here](https://github.com/xanjohns/roomies/wiki/Project-Requirements)
