@@ -58,4 +58,4 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
 - [Org Chart]()
 - [Requirements](https://docs.google.com/document/d/1WSMl647SCS4Dy50kNeglKqBYJMVxjykfGRvlpCP52bU/edit?usp=share_link)
 - [PERT Chart](https://drive.google.com/file/d/1vbo_mlObGIMHqNUVRxuN4a5sUGPmA9n2/view?usp=share_link)
-- [Gantt Chart]()
+- [Gantt Chart](https://drive.google.com/file/d/1EreTWDqBlWuhjB1PvoiOXdcnfWTpymb9/view?usp=share_link)
