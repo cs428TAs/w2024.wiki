@@ -33,7 +33,7 @@ See other wiki [here](https://github.com/xanjohns/roomies/wiki/Project-Requireme
 See other wiki [here](https://github.com/xanjohns/roomies/wiki/Gantt-chart)
 
 ## PERT Chart
-See other wiki [here[(https://github.com/xanjohns/roomies/wiki/PERT-Chart)
+See other wiki [here](https://github.com/xanjohns/roomies/wiki/PERT-Chart)
 
 
 
