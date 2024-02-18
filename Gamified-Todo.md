@@ -41,6 +41,7 @@ Notifications
 ## Status Reports
 - [Status Report 2/3/2024](https://docs.google.com/spreadsheets/d/1-p3SQTt4Sn89Iqk0GZdRx_zznXwzaKBbUZ_kRlWxi7s/edit?usp=sharing)
 - [Status Report 2/10/2024](https://docs.google.com/spreadsheets/d/10rgGhGMILRl05apIf_nzjuPP0d4UYXlzwwCD1psq5sE/edit?usp=sharing)
+- [Status Report 2/17/2024](https://docs.google.com/spreadsheets/d/1C88JjdJBfChOJSTv9vxzOzEy-Lb1geyEvD3LjpMkUds/edit?usp=sharing)
 
 ## Organization Chart 
 
@@ -144,7 +145,14 @@ Finished ui
 </details>
 
 ## Pert & Gantt Charts
-due Feb 17
+
+- <details close>
+<summary>Pert Chart (img)</summary>
+
+![Pert GamePlan](https://github.com/cs428TAs/w2024/assets/99697554/9ba8a03d-ee54-4aca-93c9-743e58fcf123)
+</details> 
+- [Pert Chart (link)](https://www.canva.com/design/DAF85A-FGkc/RlZJqZNoeUB9h87HYUqQgw/edit?utm_content=DAF85A-FGkc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Gantt](https://docs.google.com/spreadsheets/d/1hZbrWPim-0oZ4ZVL65LpPjKvo2-H-UYJw5tcTWryeyQ/edit?usp=sharing)
 
 ## Architecture and Design
 <details close>
