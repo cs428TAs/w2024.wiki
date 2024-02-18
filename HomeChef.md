@@ -17,9 +17,6 @@ The best part is that if you plan the recipes, a grocery list can be generated f
 * Amy Techavimol
 * Rachel Perrier
 
-# Org Chart 
-![Org chart](https://github.com/cs428TAs/w2024/assets/77408957/9fe493bd-f234-4f9c-b417-608ead692f2a)
-
 # Role Responsibilities
 
 | Role                       | Responsibilities                                                                                                                |
@@ -46,7 +43,8 @@ This list is a vision of the application's potential. In no way does this mean t
 6. Grocery List
 7. Add personal recipes
 
-# Documents
+# Documents / Deliverables
+[Org chart](https://github.com/cs428TAs/w2024/assets/77408957/9fe493bd-f234-4f9c-b417-608ead692f2a) <br>
 [Requirements.pdf](https://github.com/cs428TAs/w2024/files/14231394/Requirements.pdf) <br>
 [PERT Chart](https://github.com/cs428TAs/w2024/assets/77408957/f6a3edf2-fca2-41d5-b5f8-456a9ceadb56) <br>
 [Gantt Chart](https://github.com/cs428TAs/w2024/files/14321153/Online_Gantt_20240216.pdf)
