@@ -29,8 +29,11 @@ This will be a web app that can be used for by roommates when they move in toget
 ## Project Requirements
 See other wiki [here](https://github.com/xanjohns/roomies/wiki/Project-Requirements)
 
-## Gantt chart
-See other wick [here](https://github.com/xanjohns/roomies/wiki/Gantt-chart)
+## Gantt Chart
+See other wiki [here](https://github.com/xanjohns/roomies/wiki/Gantt-chart)
+
+## PERT Chart
+See other wiki [here[(https://github.com/xanjohns/roomies/wiki/PERT-Chart)
 
 
 
