@@ -17,6 +17,8 @@ The blogging aspect would be open-ended - pictures, writing, thoughts, etc. Ther
 
 # Deliverables
 - [Requirements Doc](https://docs.google.com/document/d/1VqFSK1OssOP95FQNS_7uxAyubML-rMSR_iVopM7GthU/edit?usp=sharing)
+- [PERT Chart]()
+- [Gantt Chart](https://docs.google.com/document/d/1-tad-StHP0GlvfRpJYHILzkDak0cyg2p/edit?usp=sharing)
 
 # Status Reports
 - [1: 02/03](https://docs.google.com/spreadsheets/d/1SPVN35iyC6VlxaII70yDo8stVjY9LVJd/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
