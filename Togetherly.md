@@ -39,13 +39,13 @@ Each week's status report will run from the start of the previous Friday to the 
 # Team Organization
 
 Nathan Walker | *Project Manager, Quality Assurance Lead*  
-Kylie Callaway | *Chief Architect, Library & Configuration Manager*  
-Andrew Thibaudeau | *UI Designer, Front-end Business Logic Developer*  
+Kylie Callaway | *Chief Architect, Library & Configuration Manager, Front-end Business Logic Developer*  
+Andrew Thibaudeau | *UI Designer*  
 Ryan Harper | *Database Developer*
 
 ## Org Chart
 
-![Org Chart](https://drive.usercontent.google.com/download?id=1-Inc94C7PhCdFqnAg_kWM6CPslOqfzgl&export=download)
+![Org Chart](https://drive.usercontent.google.com/download?id=1-Inc94C7PhCdFqnAg_kWM6CPslOqfzgl&export=download&v=2)
 
 ## Roles and Responsibilities
 
@@ -70,7 +70,7 @@ Ryan Harper | *Database Developer*
 - Design the layout and style of the GUI
 - Implement the GUI in Flutter
 
-**Front-end Business Logic Developer** - Andrew Thibaudeau
+**Front-end Business Logic Developer** - Kylie Callaway
 
 - Write the code that connects the GUI and database layers
 - Coordinate with the UI Designer and Database Developer
