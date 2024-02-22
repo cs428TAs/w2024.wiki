@@ -19,6 +19,7 @@ The blogging aspect would be open-ended - pictures, writing, thoughts, etc. Ther
 - [Requirements Doc](https://docs.google.com/document/d/1VqFSK1OssOP95FQNS_7uxAyubML-rMSR_iVopM7GthU/edit?usp=sharing)
 - [PERT Chart](https://drive.google.com/file/d/1fpfpnC5c6tKA_3joX2Dhh1RP4ixBY8FE/view?usp=drive_link)
 - [Gantt Chart](https://drive.google.com/file/d/1-tad-StHP0GlvfRpJYHILzkDak0cyg2p/view?usp=drive_link)
+- [Architecture and Design Doc](https://docs.google.com/document/d/1VYJ_GQiRkkBm5Iw-PjDhbLmafQbCR_MWO4NLX8E_bbM/edit?usp=sharing)
 
 # Status Reports
 - [1: 02/03](https://docs.google.com/spreadsheets/d/1SPVN35iyC6VlxaII70yDo8stVjY9LVJd/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
