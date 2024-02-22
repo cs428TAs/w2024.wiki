@@ -12,7 +12,6 @@ We may include the ability to see friends/take tests against friends.
 
 * Algorithmic/Problem Solving
 * Common Interview
-* Syntax
 * Infrastructure/Cloud
 
 ## Delivery Methods
