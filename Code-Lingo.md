@@ -53,6 +53,10 @@ Jared Devenport
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/14ntbXEh2jSyhhD1Kbrvk0RueevxOWT5R/edit?usp=sharing&ouid=107702253236933701707&rtpof=true&sd=true)
 
+# Architecture and Design
+
+[Architecture and Design Document](https://docs.google.com/document/d/1RXSZ4pFeaefK6MtGW4Pq8HTeN2MBUlO5kzM6Xk6tr6k/edit?usp=sharing)
+
 # Status Reports
 
 - [Report 1 (2/3)](https://docs.google.com/spreadsheets/d/1woBd59Fa75jnKNue_7nqy-9bVn8BFk2N_vpf_fPVIO8/edit?usp=sharing)
