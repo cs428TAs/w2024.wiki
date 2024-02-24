@@ -78,7 +78,6 @@ Ryan Harper | *Database Developer*
 
 - Implement the Chief Architect's database design in Supabase using SQL
 - Integrate the database into the Flutter app
-- Implement the model classes in Dart
 
 **Quality Assurance Lead** - Nathan Walker
 
@@ -90,6 +89,7 @@ Ryan Harper | *Database Developer*
 - Maintain the configuration and dependencies of Flutter project
 - Maintain GitHub pages and any CI/CD pipelines
 - Curate new libraries for critical functionality
+- Implement the model classes in Dart
 
 
 # Key Technologies
