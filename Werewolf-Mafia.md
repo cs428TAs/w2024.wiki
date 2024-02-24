@@ -27,3 +27,5 @@ This project can be scaled up or down depending on the time we have available. W
 
 [Requirements on Google Drive](https://docs.google.com/document/d/1H0j7VrzWhlCLobVSC7wBI5eqzpAZDfGrxLiAsaX77Wc/edit?usp=drive_link)
 
+[Arch and Design Google Drive](https://drive.google.com/file/d/1pBx6Anq2rmE5krZCyo2Xrd-sQVSlKzRe/view?usp=drive_link)
+
