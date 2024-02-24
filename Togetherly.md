@@ -97,12 +97,12 @@ Ryan Harper | *Database Developer*
 
 # Key Technologies
 
-## Frontend
+## Front-end
 
 * UI Framework: Flutter
 * Programming Language: Dart
 
-## Backend
+## Back-end
 
 * Database: Supabase
 
