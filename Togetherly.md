@@ -51,8 +51,8 @@ Ryan Harper | *Database Developer*
 
 - Facilitate team meetings and maintain meeting notes
 - Maintain the project wiki
+- Maintain the task board in Asana
 - Contact team members periodically to remind them of tasks and check in on progress
-- Assign development tasks to team members
 - Fill out and submit the weekly status report
 - Report to the TA/professor
 
@@ -61,7 +61,6 @@ Ryan Harper | *Database Developer*
 - Design the high-level modules of the app
 - Define the interfaces between modules
 - Design the flow between pages of the app
-- Maintain the current list of tasks in GitHub Projects
 
 **UI Designer** - Andrew Thibaudeau
 
@@ -70,7 +69,8 @@ Ryan Harper | *Database Developer*
 
 **Front-end Business Logic Developer** - Kylie Callaway
 
-- Write the code that connects the GUI and database layers
+- Implement the model classes in Dart
+- Implement the providers that connect the UI and service layers
 - Coordinate with the UI Designer and Database Developer
 - Work with the Chief Architect to refine interface definitions
 
@@ -89,7 +89,6 @@ Ryan Harper | *Database Developer*
 - Maintain the configuration and dependencies of Flutter project
 - Maintain GitHub pages and any CI/CD pipelines
 - Curate new libraries for critical functionality
-- Implement the model classes in Dart
 
 
 # Key Technologies
