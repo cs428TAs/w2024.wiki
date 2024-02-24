@@ -72,3 +72,7 @@ Bridge Developer: Bridge the gap between front-end and back-end. Help with integ
 ## GANTT Chart
 
 ![](https://media.discordapp.net/attachments/1199123281450635375/1207861470105174016/Dinner_Date_Gantt.jpg?ex=65e12fa7&is=65cebaa7&hm=9db33dc13d59d39b62d6ad1a88ae4883566936a416c5beb6c9a3ab9f6ce3dbb9&=&format=webp&width=2880&height=1135)
+
+## Architecture and Design
+
+[Architecture](https://drive.google.com/file/d/1mYx5FLSskmZwGWhxZs6Ijn6zV-P9skz6/view?usp=sharing)
