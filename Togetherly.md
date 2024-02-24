@@ -25,13 +25,14 @@ See [this Google Doc](https://docs.google.com/document/d/1ohHp3yJdaSCTz_mtaSaosN
 
 Each week's status report will run from the start of the previous Friday to the end of Thursday that week. A link to the most recent status report can be found below, with previous weeks available in the collapsible section beneath it.
 
-**Current Status Report:** [#03 - 9 February to 15 February 2024](https://docs.google.com/spreadsheets/d/1-S9vAlOz4T4iape8oGc1-CdwHZnMRC_2/edit?usp=drive_link&ouid=103392720121892855818&rtpof=true&sd=true)
+**Current Status Report:** [#04 - 16 February to 22 February 2024](https://docs.google.com/spreadsheets/d/100uNl5mC0AWlSghMMM-QePVuH5Ee7n9R/edit?usp=sharing&ouid=103392720121892855818&rtpof=true&sd=true)
 
 <details>
 <summary><b>Previous Status Reports</b></summary>
 
 * [#01 - 26 January to 1 February 2024](https://docs.google.com/spreadsheets/d/1-7EuYGh-rk8Q916AEtS0vH1RGSCERnFD/edit?usp=drive_link&ouid=103392720121892855818&rtpof=true&sd=true)
 * [#02 - 2 February to 8 February 2024](https://docs.google.com/spreadsheets/d/1-KF8XULPeFCGfrtvUUyq7_Eejo5TPBiL/edit?usp=drive_link&ouid=103392720121892855818&rtpof=true&sd=true)
+* [#03 - 9 February to 15 February 2024](https://docs.google.com/spreadsheets/d/1-S9vAlOz4T4iape8oGc1-CdwHZnMRC_2/edit?usp=drive_link&ouid=103392720121892855818&rtpof=true&sd=true)
 
 </details>
 
