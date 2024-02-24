@@ -10,15 +10,12 @@ The idea of this project is to create an app for parents to manage schedules, ch
 </details>
 
 
-# Requirements
+# Deliverables
 
-See [this Google Doc](https://docs.google.com/document/d/1ohHp3yJdaSCTz_mtaSaosNmd9tqkvOUrg58utH8N4oI/edit?usp=sharing) for details regarding our project's planned requirements.
-
-
-# Gantt and PERT Charts
-
-* [Gantt Chart (latest snapshot)](https://app.instagantt.com/shared/s/1206626174587804/latest)
-* [PERT Chart](https://drive.google.com/file/d/1-PqNbe6985xaLHbR6ymEZovyTMGg1oJJ/view?usp=sharing)
+* [Organization chart](#org-chart)
+* [Requirements](https://docs.google.com/document/d/1ohHp3yJdaSCTz_mtaSaosNmd9tqkvOUrg58utH8N4oI/edit?usp=sharing)
+* [Gantt chart (latest snapshot)](https://app.instagantt.com/shared/s/1206626174587804/latest) and [PERT chart](https://drive.google.com/file/d/1-PqNbe6985xaLHbR6ymEZovyTMGg1oJJ/view?usp=sharing)
+* [Architecture and design document](https://docs.google.com/document/d/1NPbyIEzYNgzG5k7KAXYoS8LmDh26mS7brR3meQ0EzK8/edit?usp=sharing)
 
 
 # Weekly Status Reports
