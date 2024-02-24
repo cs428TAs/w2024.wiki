@@ -42,5 +42,5 @@ A complete copy of the rulebook can be found [here](https://images-cdn.fantasyfl
 [Gantt_Chart.xlsx](https://github.com/cs428TAs/w2024/files/14319903/Gantt_Chart.xlsx)
 
 ## Architecture
-
+https://docs.google.com/document/d/1H2-VRCkUzE-JWl18fAmBXRS_2hXzigp_zEafRlT-S3I/edit?usp=sharing
 ## SQA
