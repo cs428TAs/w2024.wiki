@@ -165,6 +165,8 @@ Finished ui
 
 </details>
 
+- [Finished Design & Architecture](https://docs.google.com/document/d/1s87CJm0j2XwfMIxWv8dlj6_vMpM2Z_mvEioLxcK13gE/edit?usp=sharing)
+
 ## SQA (Test Plan)
 due Mar 3
 
