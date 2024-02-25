@@ -91,6 +91,9 @@ Integrate Harvester's inputs and outputs—the input bucket gets populated by an
 - Integrating different components created by different teams in the lab
 - Relying on the functionality of Serializer, which is out of the control of our team and is being developed in parallel.
 
+# Architecture & Design
+
+
 # Diagram
 
 This project includes the two marked parts of the below Growth Spurt diagram:
