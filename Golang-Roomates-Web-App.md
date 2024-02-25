@@ -26,6 +26,8 @@ This will be a web app that can be used for by roommates when they move in toget
 
 [Feb 11 to Feb 17](https://docs.google.com/spreadsheets/d/1a0kDtOXoj0547OX8vOh7kF_pqegkq36I/edit?usp=sharing&ouid=118092181397716014894&rtpof=true&sd=true)
 
+[Feb 18 to Feb 24](https://docs.google.com/spreadsheets/d/1n568CKvdUtvVWOj51kQpROvbLcBmCI7Q/edit?usp=sharing&ouid=118092181397716014894&rtpof=true&sd=true)
+
 ## Project Requirements
 See other wiki [here](https://github.com/xanjohns/roomies/wiki/Project-Requirements)
 
