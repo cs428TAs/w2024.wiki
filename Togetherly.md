@@ -38,7 +38,7 @@ Each week's status report will run from the start of the previous Friday to the 
 
 Nathan Walker | *Project Manager, Quality Assurance Lead*  
 Kylie Callaway | *Chief Architect, Library & Configuration Manager, Front-end Business Logic Developer*  
-Andrew Thibaudeau | *UI Designer*  
+Andrew Thibaudeau | *UI Designer and Developer*  
 Ryan Harper | *Database Developer*
 
 ## Org Chart
@@ -62,7 +62,7 @@ Ryan Harper | *Database Developer*
 - Define the interfaces between modules
 - Design the flow between pages of the app
 
-**UI Designer** - Andrew Thibaudeau
+**UI Designer and Developer** - Andrew Thibaudeau
 
 - Design the layout and style of the GUI
 - Implement the GUI in Flutter
@@ -71,7 +71,7 @@ Ryan Harper | *Database Developer*
 
 - Implement the model classes in Dart
 - Implement the providers that connect the UI and service layers
-- Coordinate with the UI Designer and Database Developer
+- Coordinate with the UI and Database developers
 - Work with the Chief Architect to refine interface definitions
 
 **Database Developer** - Ryan Harper
