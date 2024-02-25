@@ -92,7 +92,7 @@ Integrate Harvester's inputs and outputs—the input bucket gets populated by an
 - Relying on the functionality of Serializer, which is out of the control of our team and is being developed in parallel.
 
 # Architecture & Design
-
+[Architecture and Design Document](https://docs.google.com/document/d/1RXbzIGFSz8ScSLTO4y5wltxgLW5mGJf1udoxNPSXFD0/edit?usp=sharing)
 
 # Diagram
 
