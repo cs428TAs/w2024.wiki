@@ -43,7 +43,7 @@ Ryan Harper | *Database Developer*
 
 ## Org Chart
 
-![Org Chart](https://drive.usercontent.google.com/download?id=1-Inc94C7PhCdFqnAg_kWM6CPslOqfzgl&export=download&v=2)
+![Org Chart](https://drive.usercontent.google.com/download?id=1-Inc94C7PhCdFqnAg_kWM6CPslOqfzgl&export=download&v=3)
 
 ## Roles and Responsibilities
 
