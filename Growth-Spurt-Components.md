@@ -25,8 +25,11 @@ Our project is to implement the HarvesterGS and ShakerGS components of Growth Sp
  * [Status 4 Feb 24.xlsx](https://github.com/cs428TAs/w2024/files/14154512/Status.4.Feb.24.xlsx)
  * [Status 10 Feb 24.xlsx](https://github.com/cs428TAs/w2024/files/14229972/Status.10.Feb.24.xlsx)
  * [Status 17 Feb 24.xlsx](https://github.com/cs428TAs/w2024/files/14319945/Status.17.Feb.24.xlsx)
+ * [Status 24 Feb 24.xlsx](https://github.com/cs428TAs/w2024/files/14394860/Status.24.Feb.24.xlsx)
+
 
 # PERT and GANTT
+
 
 ## PERT
 ![image](https://github.com/cs428TAs/w2024/assets/13542612/67249324-a9ab-49d2-80f4-bae5ad6baac1)
