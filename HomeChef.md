@@ -47,7 +47,9 @@ This list is a vision of the application's potential. In no way does this mean t
 [Org chart](https://github.com/cs428TAs/w2024/assets/77408957/9fe493bd-f234-4f9c-b417-608ead692f2a) <br>
 [Requirements.pdf](https://github.com/cs428TAs/w2024/files/14231394/Requirements.pdf) <br>
 [PERT Chart](https://github.com/cs428TAs/w2024/assets/77408957/f6a3edf2-fca2-41d5-b5f8-456a9ceadb56) <br>
-[Gantt Chart](https://github.com/cs428TAs/w2024/files/14321153/Online_Gantt_20240216.pdf)
+[Gantt Chart](https://github.com/cs428TAs/w2024/files/14321153/Online_Gantt_20240216.pdf)<br>
+[Architecture and Design](https://github.com/cs428TAs/w2024/files/14395101/Architecture.and.Design.pdf)
+
 
 
 
@@ -56,6 +58,7 @@ This list is a vision of the application's potential. In no way does this mean t
 [2-3-2024](https://github.com/cs428TAs/w2024/files/14154523/HomeChef_report_2-3-2024.xlsx) <br>
 [2-10-2024](https://github.com/cs428TAs/w2024/files/14231392/HomeChef_report_2-10-2024.xlsx) <br>
 [2-17-2024](https://github.com/cs428TAs/w2024/files/14321416/HomeChef_report_2-17-2024.xlsx) <br>
+[2-24-2024](https://github.com/cs428TAs/w2024/files/14395108/HomeChef_report_2-24-2024.xlsx)
 
 
 
