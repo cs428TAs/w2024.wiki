@@ -57,6 +57,10 @@ Jared Devenport
 
 [Architecture and Design Document](https://docs.google.com/document/d/1RXSZ4pFeaefK6MtGW4Pq8HTeN2MBUlO5kzM6Xk6tr6k/edit?usp=sharing)
 
+# Test/SQA Plan
+
+[Test and SQA Document](https://docs.google.com/document/d/1E0oO3WfBnW_1YAqGEymRNUa2x0HHKBvjFg-6lcSph-c/edit?usp=sharing)
+
 # Status Reports
 
 - [Report 1 (2/3)](https://docs.google.com/spreadsheets/d/1woBd59Fa75jnKNue_7nqy-9bVn8BFk2N_vpf_fPVIO8/edit?usp=sharing)
