@@ -169,6 +169,6 @@ Finished ui
 - [Finished Design & Architecture](https://docs.google.com/document/d/1s87CJm0j2XwfMIxWv8dlj6_vMpM2Z_mvEioLxcK13gE/edit?usp=sharing)
 
 ## SQA (Test Plan)
-due Mar 3
+- [Software testing plans and coding standards](https://docs.google.com/document/d/1b-XNt_QH2vpXiUQkam0pAmt3iBsttZ6p8vzmy9-gpQg/edit?usp=sharing)
 
 
