@@ -94,6 +94,9 @@ Integrate Harvester's inputs and outputs—the input bucket gets populated by an
 # Architecture & Design
 [Architecture and Design Document](https://docs.google.com/document/d/1RXbzIGFSz8ScSLTO4y5wltxgLW5mGJf1udoxNPSXFD0/edit?usp=sharing)
 
+# Test Plan
+[Growth Spurt Test Plan](https://docs.google.com/document/d/1W_5IY8S69hUm5urr3U2AYYp_GVb4JQI-D5ufE98UcFo/edit?usp=sharing)
+
 # Diagram
 
 This project includes the two marked parts of the below Growth Spurt diagram:
