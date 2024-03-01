@@ -61,3 +61,4 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
 - [PERT Chart](https://drive.google.com/file/d/1vbo_mlObGIMHqNUVRxuN4a5sUGPmA9n2/view?usp=share_link)
 - [Gantt Chart](https://drive.google.com/file/d/1EreTWDqBlWuhjB1PvoiOXdcnfWTpymb9/view?usp=share_link)
 - [Architecture](https://docs.google.com/document/d/1qOIRxzAExxu6UX-u7CVQFkQ4cyLlVBpI385V9tEJ2jU/edit?usp=sharing)
+- [Test/QA Plan](https://docs.google.com/document/d/1HWm6cAMZ5F6Fc1sIFqkoEZAhfQGKNfeeYQA6rOzRbU4/edit?usp=sharing)
