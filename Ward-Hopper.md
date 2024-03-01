@@ -64,3 +64,5 @@ Lead Developer: Oversees technical aspects of project from coding to architectur
 [Status Report #3](https://docs.google.com/spreadsheets/d/1p4LpAdI8NSzSaY_9RiPdflq0RgZ0VIs0/edit#gid=164287343)
 
 [Status Report #4](https://docs.google.com/spreadsheets/d/1vwkaER4UFHaM9jFV6GaUrd6q_UYBFA5v/edit#gid=164287343)
+
+[Status Report #5](https://docs.google.com/spreadsheets/d/1844kRr2bA_NvxreDOUzNkZmsSXfdXJN3/edit#gid=164287343)
