@@ -29,3 +29,4 @@ This project can be scaled up or down depending on the time we have available. W
 
 [Arch and Design Google Drive](https://drive.google.com/file/d/1pBx6Anq2rmE5krZCyo2Xrd-sQVSlKzRe/view?usp=drive_link)
 
+[Test plan and Specification](https://docs.google.com/document/d/1uhR0YiE-qH4A7beo2KueV6F-io4SQmqjRyIgXdnjPyA/edit?usp=drive_link)
