@@ -78,3 +78,7 @@ Bridge Developer: Bridge the gap between front-end and back-end. Help with integ
 ## Architecture and Design
 
 [Architecture](https://drive.google.com/file/d/1mYx5FLSskmZwGWhxZs6Ijn6zV-P9skz6/view?usp=sharing)
+
+## Test and SQA
+
+[Test and SQA](https://docs.google.com/document/d/1fenrc022H-to_BQhDtVrG4RU8CR20mLibah5yfCGbhY/edit?usp=sharing)
