@@ -28,6 +28,8 @@ This will be a web app that can be used for by roommates when they move in toget
 
 [Feb 18 to Feb 24](https://docs.google.com/spreadsheets/d/1n568CKvdUtvVWOj51kQpROvbLcBmCI7Q/edit?usp=sharing&ouid=118092181397716014894&rtpof=true&sd=true)
 
+[Feb 25 to Mar 2](https://docs.google.com/spreadsheets/d/13KkLQ6DrfsRJvVxKq7wWtX55cwBFPY7G/edit?usp=sharing&ouid=114197089532566436556&rtpof=true&sd=true)
+
 ## Project Requirements
 See other wiki [here](https://github.com/xanjohns/roomies/wiki/Project-Requirements)
 
@@ -39,6 +41,9 @@ See other wiki [here](https://github.com/xanjohns/roomies/wiki/PERT-Chart)
 
 ## Arch and Design Doc
 View on Google Docs [here](https://docs.google.com/document/d/1abN5zVDFid8fve0J4G56UC1qDLwMs4l7TstV7dGom1g/edit?usp=sharing)
+
+## Testing Doc
+View on Google Docs [here](https://docs.google.com/document/d/10bam3mUSSqBmo6aV_VJGeimql8-Yhw2MJi2-vSDCNRE/edit?usp=sharing)
 
 
 
