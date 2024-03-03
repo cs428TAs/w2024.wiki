@@ -63,6 +63,8 @@ Bridge Developer: Bridge the gap between front-end and back-end. Help with integ
 
 [Weekly Status Report - 2/24/2024](https://docs.google.com/spreadsheets/d/1Po5c2j6Dh_j63X6O7mwGS__PS2PR-eUUdCi1zTTWNkk/edit#gid=538776240)
 
+[Weekly Status Report - 3/2/2024](https://docs.google.com/spreadsheets/d/1Po5c2j6Dh_j63X6O7mwGS__PS2PR-eUUdCi1zTTWNkk/edit#gid=246072869)
+
 ## Requirments
 
 [Requirement Doc](https://docs.google.com/document/d/148PAJw-ZfCjTQPb_k-zQY116A3H_z_C7WwztosmygkI/edit?usp=sharing)
