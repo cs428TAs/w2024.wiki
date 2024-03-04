@@ -48,7 +48,7 @@ This list is a vision of the application's potential. In no way does this mean t
 [Requirements.pdf](https://github.com/cs428TAs/w2024/files/14231394/Requirements.pdf) <br>
 [PERT Chart](https://github.com/cs428TAs/w2024/assets/77408957/f6a3edf2-fca2-41d5-b5f8-456a9ceadb56) <br>
 [Gantt Chart](https://github.com/cs428TAs/w2024/files/14321153/Online_Gantt_20240216.pdf)<br>
-[Architecture and Design](https://github.com/cs428TAs/w2024/files/14395101/Architecture.and.Design.pdf)
+[Architecture and Design](https://github.com/cs428TAs/w2024/files/14395101/Architecture.and.Design.pdf) <br>
 [SQA](https://github.com/cs428TAs/w2024/files/14471302/SQA.pdf)
 
 
