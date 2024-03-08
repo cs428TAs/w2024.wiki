@@ -23,7 +23,7 @@ The idea of this project is to create an app for parents to manage schedules, ch
 
 Each week's status report will run from the start of the previous Friday to the end of Thursday that week. A link to the most recent status report can be found below, with previous weeks available in the collapsible section beneath it.
 
-**Current Status Report:** [#05 - 23 February to 29 February 2024](https://docs.google.com/spreadsheets/d/10JjmPAOrq56SZRh7_CUZaKXp2Ov0Rufr/edit?usp=drive_link)
+**Current Status Report:** [#06 - 1 March to 7 March 2024](https://docs.google.com/spreadsheets/d/10KykZ8fGey-2qPx1WhLQpdyHWy7s7Iou/edit?usp=sharing&ouid=103392720121892855818&rtpof=true&sd=true)
 
 <details>
 <summary><b>Previous Status Reports</b></summary>
@@ -32,6 +32,7 @@ Each week's status report will run from the start of the previous Friday to the 
 * [#02 - 2 February to 8 February 2024](https://docs.google.com/spreadsheets/d/1-KF8XULPeFCGfrtvUUyq7_Eejo5TPBiL/edit?usp=drive_link&ouid=103392720121892855818&rtpof=true&sd=true)
 * [#03 - 9 February to 15 February 2024](https://docs.google.com/spreadsheets/d/1-S9vAlOz4T4iape8oGc1-CdwHZnMRC_2/edit?usp=drive_link&ouid=103392720121892855818&rtpof=true&sd=true)
 * [#04 - 16 February to 22 February 2024](https://docs.google.com/spreadsheets/d/100uNl5mC0AWlSghMMM-QePVuH5Ee7n9R/edit?usp=sharing&ouid=103392720121892855818&rtpof=true&sd=true)
+* [#05 - 23 February to 29 February 2024](https://docs.google.com/spreadsheets/d/10JjmPAOrq56SZRh7_CUZaKXp2Ov0Rufr/edit?usp=drive_link)
 
 </details>
 
