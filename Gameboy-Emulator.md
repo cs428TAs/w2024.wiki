@@ -14,6 +14,7 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
 - [gbdev Wiki](https://gbdev.io/)
 - [GB Complete Technical Reference](https://gekkio.fi/files/gb-docs/gbctr.pdf)
 - [GB CPU Manual](http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf)
+- [GB CPU Instructions](https://rgbds.gbdev.io/docs/v0.5.2/gbz80.7)
 
 # Project Team Members:
 - Project Manager: Tyson Peterson
