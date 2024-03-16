@@ -15,6 +15,7 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
 - [GB Complete Technical Reference](https://gekkio.fi/files/gb-docs/gbctr.pdf)
 - [GB CPU Manual](http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf)
 - [GB CPU Instructions](https://rgbds.gbdev.io/docs/v0.5.2/gbz80.7)
+- [GB CPU Instruction Mapping](https://www.pastraiser.com/cpu/gameboy/gameboy_opcodes.html)
 
 # Project Team Members:
 - Project Manager: Tyson Peterson
@@ -39,6 +40,7 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
    + Review minutes at the start of meetings
    + Write up code documentation
    + Assist Researcher with research topics
+   + Fill in for PM
 
 - QA Engineer: Jackson Peterson
    + Play video games
@@ -59,6 +61,7 @@ I saw that a previous team attempted an NES emulator so I thought it could be in
 - [2/24/2024](https://docs.google.com/spreadsheets/d/1IRiQs0UtEi9TgLgIM81W5awlOc6cg44O/edit?usp=sharing&ouid=113459040248689261347&rtpof=true&sd=true)
 - [3/2/2024](https://docs.google.com/spreadsheets/d/1maIskWZJTIefmNaDyTsLRqqEnFhCdH5p/edit?usp=sharing&ouid=113459040248689261347&rtpof=true&sd=true)
 - [3/9/2024](https://docs.google.com/spreadsheets/d/1Jw3i8K9dYYam2y40EDylTeJs_R6SivDn/edit?usp=sharing&ouid=113459040248689261347&rtpof=true&sd=true)
+- [3/16/2024]()
 
 # Deliverables
 - [Org Chart]()
