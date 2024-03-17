@@ -38,6 +38,8 @@ A complete copy of the rulebook can be found [here](https://images-cdn.fantasyfl
 ![image](https://github.com/cs428TAs/w2024/assets/83244060/6d074a60-f92b-42f6-bb3d-724de2e11593)
 ### Week of March 9th
 ![image](https://github.com/cs428TAs/w2024/assets/83244060/f66f52d4-ca68-413a-8c35-5a87f106a68c)
+### Week of March 16th
+![image](https://github.com/cs428TAs/w2024/assets/83244060/00d11ea5-7b40-413b-9f40-419320bc346e)
 
 ## Project Requirements
 [Requirements.pdf](https://github.com/cs428TAs/w2024/files/14230313/Requirements.pdf)
@@ -47,8 +49,9 @@ A complete copy of the rulebook can be found [here](https://images-cdn.fantasyfl
 
 [Gantt_Chart.xlsx](https://github.com/cs428TAs/w2024/files/14319903/Gantt_Chart.xlsx)
 
-[testSQA.pdf](https://github.com/cs428TAs/w2024/files/14472048/testSQA.pdf)
-
 ## Architecture
 https://docs.google.com/document/d/1H2-VRCkUzE-JWl18fAmBXRS_2hXzigp_zEafRlT-S3I/edit?usp=sharing
+
 ## SQA
+
+[testSQA.pdf](https://github.com/cs428TAs/w2024/files/14472048/testSQA.pdf)
