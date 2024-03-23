@@ -36,7 +36,7 @@ Our project is to implement the HarvesterGS and ShakerGS components of Growth Sp
 
 
 ## PERT
-![image](https://github.com/cs428TAs/w2024/assets/13542612/67249324-a9ab-49d2-80f4-bae5ad6baac1)
+![GrowthSpurt PERT Chart](https://github.com/cs428TAs/w2024/assets/13542612/73d60cac-ef69-4fe2-acf2-2c9b39dd2ad6)
 
 ## Gantt
 ```mermaid
