@@ -54,7 +54,7 @@ gantt
     Milestone 1  :milestone, 2024-03-29,  0d
 
     section Milestone 2
-    Set up FamilySearch in CI/CD  :active, 2024-02-15, 2024-03-16
+    Set up FamilySearch in CI/CD  :done, 2024-02-15, 2024-03-16
     Find PIDs  :done 2024-03-05, 2024-03-9
     Find ARKs  :done 2024-03-05, 2024-03-9
     Integrate into Milestone 2  :done 2024-03-09, 2024-03-22
