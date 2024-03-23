@@ -49,7 +49,7 @@ gantt
     Repo Setup  :done,  2024-01-29,2024-01-30
     Terraform    :done,  2024-01-30,2024-02-12
     Build Lambdas  :done,  2024-02-09, 2024-02-16
-    Setup ECS  :active,  2024-02-09, 2024-02-25
+    Setup ECS  :active,  2024-02-09, 2024-03-25
     Integrate into Milestone 1  :done, 2024-02-16, 2024-03-05
     Milestone 1  :milestone, 2024-03-29,  0d
 
