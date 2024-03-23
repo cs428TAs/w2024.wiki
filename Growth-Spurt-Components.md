@@ -49,16 +49,15 @@ gantt
     Repo Setup  :done,  2024-01-29,2024-01-30
     Terraform    :done,  2024-01-30,2024-02-12
     Build Lambdas  :done,  2024-02-09, 2024-02-16
-    Setup ECS  :done,  2024-02-09, 2024-02-16
+    Setup ECS  :active,  2024-02-09, 2024-02-25
     Integrate into Milestone 1  :done, 2024-02-16, 2024-03-05
-    Create automated Tests  :active, 2024-02-16
     Milestone 1  :milestone, 2024-03-29,  0d
 
     section Milestone 2
     Set up FamilySearch in CI/CD  :active, 2024-02-15, 2024-03-16
-    Find PIDs  :2024-03-05, 2024-03-9
-    Find ARKs  :2024-03-05, 2024-03-9
-    Integrate into Milestone 2  :2024-03-09, 2024-03-22
+    Find PIDs  :done 2024-03-05, 2024-03-9
+    Find ARKs  :done 2024-03-05, 2024-03-9
+    Integrate into Milestone 2  :done 2024-03-09, 2024-03-22
     Milestone 2  :milestone, 2024-03-25,  0d
 
     section Milestone 3
