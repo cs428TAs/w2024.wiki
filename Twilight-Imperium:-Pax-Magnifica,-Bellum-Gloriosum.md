@@ -40,6 +40,9 @@ A complete copy of the rulebook can be found [here](https://images-cdn.fantasyfl
 ![image](https://github.com/cs428TAs/w2024/assets/83244060/f66f52d4-ca68-413a-8c35-5a87f106a68c)
 ### Week of March 16th
 ![image](https://github.com/cs428TAs/w2024/assets/83244060/00d11ea5-7b40-413b-9f40-419320bc346e)
+### Week of March 24th
+![image](https://github.com/cs428TAs/w2024/assets/83244060/719c498e-7e56-4faf-9258-3a332696825c)
+
 
 ## Project Requirements
 [Requirements.pdf](https://github.com/cs428TAs/w2024/files/14230313/Requirements.pdf)
