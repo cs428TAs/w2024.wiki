@@ -36,7 +36,7 @@ A picture of a restaurant slides onto your screen.
 
 # Org Chart:
 
-![](https://cdn.discordapp.com/attachments/1199123281450635375/1202418667820945408/Org_Chart.jpg?ex=65cd62a6&is=65baeda6&hm=adf99593c8e24aa023c823d0d5049b8f62753ee81b0b20d5844c893af53c7fd9&)
+![](https://media.discordapp.net/attachments/1199123281450635375/1202418667820945408/Org_Chart.jpg?ex=660dfc26&is=65fb8726&hm=599eafa11263efcf18f36d4e5df52ac864d84dd8f0efce2dee3fb3481576b44b&=&format=webp&width=2355&height=1325)
 
 # Team Role Definitions:
 Project Manager: Plan and execute software development projects, ensuring they are completed on time and within budget. Take care of completing the Status Report each week.
@@ -75,11 +75,11 @@ Bridge Developer: Bridge the gap between front-end and back-end. Help with integ
 
 ## PERT Chart
 
-![](https://media.discordapp.net/attachments/1199123281450635375/1207146438581297152/PERT_Chart.jpg?ex=65de95ba&is=65cc20ba&hm=0b1140ece988e32802d34997603c290b05e2c1140968bd4b1b53affb13dc94c6&=&format=webp&width=2880&height=1255)
+![](https://media.discordapp.net/attachments/1199123281450635375/1207146438581297152/PERT_Chart.jpg?ex=660cba3a&is=65fa453a&hm=6d1c091463fa707e02fc83936ba7202d8ccce73bce3f0695a558f41498258d8d&=&format=webp&width=2880&height=1255)
 
 ## GANTT Chart
 
-![](https://media.discordapp.net/attachments/1199123281450635375/1207861470105174016/Dinner_Date_Gantt.jpg?ex=65e12fa7&is=65cebaa7&hm=9db33dc13d59d39b62d6ad1a88ae4883566936a416c5beb6c9a3ab9f6ce3dbb9&=&format=webp&width=2880&height=1135)
+![](https://media.discordapp.net/attachments/1199123281450635375/1207861470105174016/Dinner_Date_Gantt.jpg?ex=660f5427&is=65fcdf27&hm=c31d6bd8900225887c587bfd5f991f868247e7dd95186e95c82bbad2c319b7ea&=&format=webp&width=2880&height=1135)
 
 ## Architecture and Design
 
