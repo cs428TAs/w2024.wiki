@@ -32,3 +32,4 @@ The blogging aspect would be open-ended - pictures, writing, thoughts, etc. Ther
 - [7: 03/16](https://docs.google.com/spreadsheets/d/1GQWlTaEAQYeDiXvNPWY8B6JLsC_c0I7I/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
 - [8: 03/23](https://docs.google.com/spreadsheets/d/1grRx_kUfW2n93pJrRyToQCQXSyDj0IQC/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
 - [9: 03/30](https://docs.google.com/spreadsheets/d/1Yrvgb2x2DCEfjYwoZ1giIjGmMDM5PInu/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
+- [10: 4/13](https://docs.google.com/spreadsheets/d/1Wand51LDsM8YXQ-mwdc7OGH7I1QS8E0J/edit?usp=sharing&ouid=110431412660027206400&rtpof=true&sd=true)
